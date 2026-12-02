@@ -1,4 +1,4 @@
-#规则数量:77
+#规则数量:78
 #不支持的规则数量:0
 #已排除的规则数量:0
 
@@ -60,6 +60,7 @@ payload:
   - DOMAIN,ai.google.dev
   - DOMAIN,bard.google.com
   - DOMAIN,gemini.google.com
+  - DOMAIN,robinfrontend-pa.googleapis.com
   - DOMAIN-KEYWORD,notebooklm.google
   - DOMAIN-KEYWORD,labs.google
   - DOMAIN-SUFFIX,groq.com
