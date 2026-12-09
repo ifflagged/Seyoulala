@@ -3941,7 +3941,6 @@ request if ${url} ~= /^https?:\/\/social\.blued\.cn\/users\/no_auth\/benefit/i t
 request if ${url} ~= /^https?:\/\/api\.caijingmobile\.com\/(ad|advert)\//i then reject(404)
 request if ${url} ~= /^https?:\/\/api3\.cls\.cn\/v1\/boot\/ad/i then reject(404)
 request if ${url} ~= /^https?:\/\/api\.caiyunapp\.com\/v1\/activity/i then reject_dict(200)
-response if ${url} ~= /^https?:\/\/wrapper\.cyapi\.cn\/v1\/activity\?/i then response.body.mock_file("json", "https://raw.githubusercontent.com/Keywos/rule/main/mocks/caiyun.json", 200)
 request if ${url} ~= /^https?:\/\/cn-acs\.m\.cainiao\.com\/gw\/mtop\.cainiao\.adkeyword\.get\.cn/i then reject_dict(200)
 request if ${url} ~= /^https?:\/\/cn-acs\.m\.cainiao\.com\/gw\/mtop\.cainiao\.cncommunity\.my\.station\.query\.cn/i then reject_dict(200)
 request if ${url} ~= /^https?:\/\/cn-acs\.m\.cainiao\.com\/gw\/mtop\.cainiao\.guoguo\.nbnetflow\.ads\.(batch\.show\.v2|index)\.cn/i then reject_dict(200)
@@ -5422,9 +5421,9 @@ request if ${url} ~= /^https?:\/\/(syh|www)\.zybang\.com\/adx\//i then reject(20
 #request if ${url} ~= /^https?:\/\/.+\.pstatp\.com\/img\/ad/i then reject(200, " ")
 
 [Script]
-response if ${url} ~= /#^https?:\/\/www\.pushplus\.plus.*/i then script("https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/scripts/body-rewrite.js", "[[\"replace-regex\",[[\"(<head>)\",\"$1<style\"],[\"type=\\\"text/css\\\">\",\"div.container.py-3.text-center\"],[\"{display:\",\"none!\"],[\"important}\",\"</style\"]]]]") with tag="body_rewrite_5289", timeout=30, requires_body=true
+response if ${url} ~= /#^https?:\/\/www\.pushplus\.plus.*/i then script("https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/scripts/body-rewrite.js", "[[\"replace-regex\",[[\"(<head>)\",\"$1<style\"],[\"type=\\\"text/css\\\">\",\"div.container.py-3.text-center\"],[\"{display:\",\"none!\"],[\"important}\",\"</style\"]]]]") with tag="body_rewrite_5288", timeout=30, requires_body=true
 
-response if ${url} ~= /#^https?:\/\/vv\.video\.qq\.com\/getvinfo/i then script("https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/scripts/body-rewrite.js", "[[\"replace-regex\",[[\"&sppreviewtype=\\\\d(.*)&spsrt=\\\\d\",\"&sppreviewtype=0$1&spsrt=0\"]]]]") with tag="body_rewrite_5700", timeout=30, requires_body=true
+response if ${url} ~= /#^https?:\/\/vv\.video\.qq\.com\/getvinfo/i then script("https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/scripts/body-rewrite.js", "[[\"replace-regex\",[[\"&sppreviewtype=\\\\d(.*)&spsrt=\\\\d\",\"&sppreviewtype=0$1&spsrt=0\"]]]]") with tag="body_rewrite_5699", timeout=30, requires_body=true
 
 request if ${url} ~= /^https?:\/\/ad\.12306\.cn\/ad\/ser\/getAdList/i then script("https://raw.githubusercontent.com/kokoryh/Script/master/js/12306.js") with enable=${12306_enable}, tag="12306", timeout=60, requires_body=true
 
@@ -5754,17 +5753,17 @@ response if ${url} ~= /^https?:\/\/app02\.vgtime\.com:8080\/vgtime-app\/api\/v2\
 
 response if ${url} ~= /^https?:\/\/dict\.youdao\.com\/(homepage\/promotion|course\/tab\/home|homepage\/tile)/i then script("https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/youdao/dict-youdao-ad.js") with enable=${whyiyzdccidm_enable}, tag="网易有道词典", timeout=60, requires_body=true
 
-response if ${url} ~= /^https?:\/\/(ipv4|interface\d?)\.music\.163\.com\/x?e?api\/(batch|v\d\/resource\/comment\/floor\/get)/i then script("https://raw.githubusercontent.com/Keywos/rule/main/script/wy/js/wyres.js") with tag="ne_mian", timeout=20, requires_body=true, binary_body_mode=true
+response if ${url} ~= /^https?:\/\/(ipv4|interface\d?)\.music\.163\.com\/x?e?api\/(batch|v\d\/resource\/comment\/floor\/get)/i then script("https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/wyy/wyy.js") with tag="ne_mian", timeout=20, requires_body=true, binary_body_mode=true
 
-response if ${url} ~= /^https?:\/\/(ipv4|interface\d?)\.music\.163\.com\/x?e?api\/link\/home\/framework\/tab/i then script("https://raw.githubusercontent.com/Keywos/rule/main/script/wy/js/wyres.js", {${MY}, ${DT}, ${FX}}) with tag="ne_tab", timeout=20, requires_body=true, binary_body_mode=true
+response if ${url} ~= /^https?:\/\/(ipv4|interface\d?)\.music\.163\.com\/x?e?api\/link\/home\/framework\/tab/i then script("https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/wyy/wyy.js", {${MY}, ${DT}, ${FX}}) with tag="ne_tab", timeout=20, requires_body=true, binary_body_mode=true
 
-response if ${url} ~= /^https?:\/\/(ipv4|interface\d?)\.music\.163\.com\/x?e?api\/(homepage\/block\/page|link\/page\/rcmd\/(resource\/show|block\/resource\/multi\/refresh))/i then script("https://raw.githubusercontent.com/Keywos/rule/main/script/wy/js/wyres.js", {${PRGG}, ${PRRK}, ${PRDRD}, ${PRSCVPT}, ${PRST}, ${PRRR}, ${HMPR}, ${PRMST}, ${PRCN}}) with tag="ne_home", timeout=20, requires_body=true, binary_body_mode=true
+response if ${url} ~= /^https?:\/\/(ipv4|interface\d?)\.music\.163\.com\/x?e?api\/(homepage\/block\/page|link\/page\/rcmd\/(resource\/show|block\/resource\/multi\/refresh))/i then script("https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/wyy/wyy.js", {${PRGG}, ${PRRK}, ${PRDRD}, ${PRSCVPT}, ${PRST}, ${PRRR}, ${HMPR}, ${PRMST}, ${PRCN}}) with tag="ne_home", timeout=20, requires_body=true, binary_body_mode=true
 
-response if ${url} ~= /^https?:\/\/(ipv4|interface\d?)\.music\.163\.com\/x?e?api\/link\/page\/discovery\/resource\/show/i then script("https://raw.githubusercontent.com/Keywos/rule/main/script/wy/js/wyres.js") with tag="ne_fx", timeout=20, requires_body=true, binary_body_mode=true
+response if ${url} ~= /^https?:\/\/(ipv4|interface\d?)\.music\.163\.com\/x?e?api\/link\/page\/discovery\/resource\/show/i then script("https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/wyy/wyy.js") with tag="ne_fx", timeout=20, requires_body=true, binary_body_mode=true
 
-response if ${url} ~= /^https?:\/\/(ipv4|interface\d?)\.music\.163\.com\/x?e?api\/link\/position\/show\/resource/i then script("https://raw.githubusercontent.com/Keywos/rule/main/script/wy/js/wyres.js") with tag="ne_mybarad", timeout=20, requires_body=true, binary_body_mode=true
+response if ${url} ~= /^https?:\/\/(ipv4|interface\d?)\.music\.163\.com\/x?e?api\/link\/position\/show\/resource/i then script("https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/wyy/wyy.js") with tag="ne_mybarad", timeout=20, requires_body=true, binary_body_mode=true
 
-response if ${url} ~= /^https?:\/\/(ipv4|interface\d?)\.music\.163\.com\/x?e?api\/user\/follow\/users\/mixed\/get/i then script("https://raw.githubusercontent.com/Keywos/rule/main/script/wy/js/wyres.js") with tag="ne_foll", timeout=20, requires_body=true, binary_body_mode=true
+response if ${url} ~= /^https?:\/\/(ipv4|interface\d?)\.music\.163\.com\/x?e?api\/user\/follow\/users\/mixed\/get/i then script("https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/wyy/wyy.js") with tag="ne_foll", timeout=20, requires_body=true, binary_body_mode=true
 
 response if ${url} ~= /^https\:\/\/(weixin110\.qq|security.wechat)\.com\/cgi-bin\/mmspamsupport-bin\/newredirectconfirmcgi\?/i then script("https://raw.githubusercontent.com/zZPiglet/Task/master/asset/UnblockURLinWeChat.js") with enable=${lmjpxmvi_enable}, tag="UnblockURLinWeChat-解除微信链接限制", timeout=60, requires_body=true
 
