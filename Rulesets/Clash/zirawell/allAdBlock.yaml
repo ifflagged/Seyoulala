@@ -1,4 +1,4 @@
-#规则数量:1444
+#规则数量:1442
 #不支持的规则数量:0
 #已排除的规则数量:0
 
@@ -192,8 +192,6 @@ payload:
   - DOMAIN,al.autohome.com.cn
   - DOMAIN,als.baidu.com
   - DOMAIN,amap-aos-info-nogw.amap.com
-  - DOMAIN,amdc-sibling.alipay.com.cn
-  - DOMAIN,amdc.alipay.com
   - DOMAIN,amdc.m.youku.com
   - DOMAIN,analytics-api.smzdm.com
   - DOMAIN,analytics.95516.com
