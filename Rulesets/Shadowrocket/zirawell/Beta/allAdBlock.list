@@ -1,4 +1,4 @@
-#规则数量:1442
+#规则数量:1443
 #不支持的规则数量:0
 #已排除的规则数量:0
 
@@ -506,6 +506,7 @@ DOMAIN,sin3-ib.adnxs.com
 DOMAIN,smarket.dian.so
 DOMAIN,smartop-sdkapi-ipv6.jiguang.cn
 DOMAIN,smartop-sdkapi.jiguang.cn
+DOMAIN,sodefaultwordapi.paas.cmbchina.com
 DOMAIN,sofire.baidu.com
 DOMAIN,soul-ad.soulapp.cn
 DOMAIN,spider-tracker.xiaohongshu.com
