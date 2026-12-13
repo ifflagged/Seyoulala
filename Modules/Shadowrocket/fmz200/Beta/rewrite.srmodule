@@ -9,7 +9,7 @@
 #!tg-channel=https://t.me/inaisi
 #!category=去广告, 奶思
 #!system=iOS, iPadOS
-#!date=2026-11-11 22:01:29
+#!date=2026-12-12 23:23:36
 #!remark=下方的所有规则都标注了对应的hostname，可能存在错误或者遗漏，欢迎反馈。对于无法/可选MITM的hostname都特别做了“如开启可自行添加主机名”提示，如果提示后面没有标注主机名则包含所有主机名，否则只包含提示语后面的主机名。
 
 [Rule]
@@ -971,6 +971,511 @@ DOMAIN-SUFFIX,browser.gwdang.com,REJECT
 DOMAIN-SUFFIX,router.gwdang.com,REJECT
 # > 光大银行 阳光惠生活
 DOMAIN-KEYWORD,talk.bz.getui.com,REJECT
+# 若有问题自行设置白名单
+DOMAIN-SUFFIX,miaozhen.com,REJECT
+DOMAIN-SUFFIX,ad-sign.byteimg.com,REJECT
+DOMAIN-SUFFIX,tos.pstatp.com,REJECT
+DOMAIN-KEYWORD,asiad.byteactivity,REJECT
+DOMAIN-KEYWORD,pangolin-sdk-toutiao,REJECT
+DOMAIN-KEYWORD,pglstatp-toutiao,REJECT
+DOMAIN-SUFFIX,pangolin.snssdk.com,REJECT
+DOMAIN-SUFFIX,video-cn.snssdk.com,REJECT
+DOMAIN-SUFFIX,getui.com,REJECT
+DOMAIN-SUFFIX,getui.net,REJECT
+DOMAIN-SUFFIX,gepush.com,REJECT
+DOMAIN-SUFFIX,igexin.com,REJECT
+DOMAIN-SUFFIX,log.aliyuncs.com,REJECT
+DOMAIN-SUFFIX,zlsdk.1rtb.net,REJECT
+DOMAIN-SUFFIX,cdntips.net,REJECT
+DOMAIN-SUFFIX,tfogc.com,REJECT
+#DOMAIN-KEYWORD,volc,REJECT
+#host-keyword, volc, reject
+DOMAIN-KEYWORD,umeng,REJECT
+DOMAIN-SUFFIX,1a-1791.com,REJECT
+DOMAIN-SUFFIX,rumble.com,REJECT
+# Ad-Stir
+DOMAIN-SUFFIX,ad-stir.com,REJECT
+# Adadapted
+DOMAIN-SUFFIX,adadapted.com,REJECT
+DOMAIN-SUFFIX,ads.adadapted.com,REJECT
+# AdChina
+DOMAIN-SUFFIX,adchina.com,REJECT
+DOMAIN-SUFFIX,adchina.io,REJECT
+# AddThis
+DOMAIN-SUFFIX,addthis.com,REJECT
+DOMAIN-SUFFIX,addthisedge.com,REJECT
+# Adform
+DOMAIN-KEYWORD,adform,REJECT
+# Adhouyi (广告后台)
+DOMAIN-SUFFIX,ad.adhouyi.cn,REJECT
+DOMAIN-SUFFIX,adhouyi.com,REJECT
+# Adinall
+DOMAIN-SUFFIX,adinall.com,REJECT
+# Adition
+DOMAIN-SUFFIX,ad8.adfarm1.adition.com,REJECT
+DOMAIN-SUFFIX,dsp.adfarm1.adition.com,REJECT
+# Adjust
+DOMAIN-SUFFIX,adjust.io,REJECT
+# Admarvel
+DOMAIN-SUFFIX,admarvel.com,REJECT
+# AdRoll
+DOMAIN-SUFFIX,adroll.com,REJECT
+# Adtaily
+DOMAIN-SUFFIX,adtaily.com,REJECT
+# Adups
+DOMAIN-SUFFIX,fota4.adups.cn,REJECT
+DOMAIN-SUFFIX,adups.com,REJECT
+# Adview
+DOMAIN-SUFFIX,adview.cn,REJECT
+# Adwo
+DOMAIN-SUFFIX,adwo.com,REJECT
+# Adzerk
+DOMAIN-SUFFIX,adzerk.net,REJECT
+# Ad-m.asia
+DOMAIN-SUFFIX,sync-dsp.ad-m.asia,REJECT
+# AdColony
+DOMAIN-SUFFIX,adcolony.com,REJECT
+# AerServ
+DOMAIN-SUFFIX,aerserv.com,REJECT
+# Airpush
+DOMAIN-SUFFIX,airpush.com,REJECT
+# App-Adforce
+DOMAIN-SUFFIX,app-adforce.jp,REJECT
+# Appadhoc
+DOMAIN-SUFFIX,appadhoc.com,REJECT
+DOMAIN-SUFFIX,sdk.appadhoc.com,REJECT
+# AppsFlyer
+DOMAIN-SUFFIX,appsflyer.com,REJECT
+# Appdriver
+DOMAIN-SUFFIX,appdriver.cn,REJECT
+DOMAIN-SUFFIX,appdriver.com.cn,REJECT
+# Cacafly
+DOMAIN-SUFFIX,ad.cacafly.com,REJECT
+DOMAIN-SUFFIX,cacafly.net,REJECT
+# Casale Media
+DOMAIN-SUFFIX,casalemedia.com,REJECT
+DOMAIN-SUFFIX,as.casalemedia.com,REJECT
+DOMAIN-SUFFIX,ssum.casalemedia.com,REJECT
+# Chartboost
+DOMAIN-SUFFIX,chartboost.com,REJECT
+# Clicki
+DOMAIN-SUFFIX,clicki.cn,REJECT
+# CNZZ
+DOMAIN-SUFFIX,cnzz.com,REJECT
+DOMAIN-SUFFIX,s96.cnzz.com,REJECT
+# Criteo
+DOMAIN-SUFFIX,criteo.net,REJECT
+DOMAIN-SUFFIX,criteo.com,REJECT
+DOMAIN-SUFFIX,dis.crieto.com,REJECT
+DOMAIN-SUFFIX,cas.criteo.com,REJECT
+DOMAIN-SUFFIX,dis.criteo.com,REJECT
+DOMAIN-SUFFIX,gum.criteo.com,REJECT
+DOMAIN-SUFFIX,rtax.criteo.com,REJECT
+DOMAIN-SUFFIX,widget.criteo.com,REJECT
+DOMAIN-SUFFIX,dis.us.criteo.com,REJECT
+# comScore
+DOMAIN-SUFFIX,scorecardresearch.com,REJECT
+DOMAIN-SUFFIX,b.scorecardresearch.com,REJECT
+DOMAIN-SUFFIX,sb.scorecardresearch.com,REJECT
+DOMAIN-SUFFIX,udm.scorecardresearch.com,REJECT
+# Dianjoy
+DOMAIN-SUFFIX,dianjoy.com,REJECT
+DOMAIN-SUFFIX,a.dianjoy.com,REJECT
+DOMAIN-SUFFIX,fast-cdn.dianjoy.com,REJECT
+# Dianru
+DOMAIN-SUFFIX,dianru.com,REJECT
+DOMAIN-SUFFIX,api.dianru.com,REJECT
+DOMAIN-SUFFIX,api.android.dianru.com,REJECT
+# dtscout
+DOMAIN-KEYWORD,dtscout,REJECT
+DOMAIN-SUFFIX,dtscout.com,REJECT
+# Exoclick
+DOMAIN-SUFFIX,main.exoclick.com,REJECT
+DOMAIN-SUFFIX,syndication.exoclick.com,REJECT
+# Exosrv
+DOMAIN-SUFFIX,exosrv.com,REJECT
+DOMAIN-SUFFIX,ads.exosrv.com,REJECT
+# Flurry
+DOMAIN-SUFFIX,flurry.com,REJECT
+DOMAIN-SUFFIX,ad.flurry.com,REJECT
+DOMAIN-SUFFIX,adlog.flurry.com,REJECT
+DOMAIN-SUFFIX,proton.flurry.com,REJECT
+DOMAIN-SUFFIX,flurry.cachefly.net,REJECT
+# Guomob (果盟)
+DOMAIN-SUFFIX,guomob.com,REJECT
+# GrowingIO
+DOMAIN-SUFFIX,giocdn.com,REJECT
+DOMAIN-SUFFIX,growingio.com,REJECT
+DOMAIN-SUFFIX,api.growingio.com,REJECT
+DOMAIN-SUFFIX,apihk.growingio.com,REJECT
+DOMAIN-SUFFIX,crashapi.growingio.com,REJECT
+DOMAIN-SUFFIX,t.growingio.com,REJECT
+DOMAIN-SUFFIX,tags.growingio.com,REJECT
+# iClick
+DOMAIN-SUFFIX,mfan.iclick.com.cn,REJECT
+# Innity
+DOMAIN-SUFFIX,innity.com,REJECT
+DOMAIN-SUFFIX,avn.innity.com,REJECT
+DOMAIN-SUFFIX,cast.innity.com,REJECT
+DOMAIN-SUFFIX,innity.net,REJECT
+DOMAIN-SUFFIX,cdn.innity.net,REJECT
+DOMAIN-SUFFIX,cdn.media.innity.net,REJECT
+DOMAIN-SUFFIX,ssl-cdn.media.innity.net,REJECT
+# Inveno
+DOMAIN-SUFFIX,business.inveno.com,REJECT
+DOMAIN-SUFFIX,malacca.inveno.com,REJECT
+DOMAIN-SUFFIX,zuimeitianqi.inveno.com,REJECT
+# InMobi
+DOMAIN-SUFFIX,inmobi.cn,REJECT
+DOMAIN-SUFFIX,inmobicdn.cn,REJECT
+DOMAIN-SUFFIX,inmobi.com,REJECT
+DOMAIN-SUFFIX,inmobi.net,REJECT
+DOMAIN-SUFFIX,inmobicdn.net,REJECT
+# IronSource
+DOMAIN-SUFFIX,ironsrc.com,REJECT
+DOMAIN-SUFFIX,supersonic.com,REJECT
+DOMAIN-SUFFIX,supersonicads.com,REJECT
+# iPinYou (品友互动)
+DOMAIN-SUFFIX,ipinyou.com,REJECT
+# Jesgoo
+DOMAIN-SUFFIX,jesgoo.com,REJECT
+DOMAIN-SUFFIX,cdn.jesgoo.com,REJECT
+DOMAIN-SUFFIX,rcv.jesgoo.com,REJECT
+# JuicyAds
+DOMAIN-SUFFIX,juicyads.com,REJECT
+DOMAIN-SUFFIX,juicyads.in,REJECT
+DOMAIN-SUFFIX,adserver.juicyads.com,REJECT
+DOMAIN-SUFFIX,img.jizzads.com,REJECT
+# Kejet
+DOMAIN-SUFFIX,kejet.com,REJECT
+DOMAIN-SUFFIX,as.kejet.com,REJECT
+DOMAIN-SUFFIX,code.kejet.com,REJECT
+DOMAIN-SUFFIX,dmacore.kejet.com,REJECT
+DOMAIN-SUFFIX,kejet.net,REJECT
+DOMAIN-SUFFIX,as.kejet.net,REJECT
+DOMAIN-SUFFIX,aw.kejet.net,REJECT
+DOMAIN-SUFFIX,ck.kejet.net,REJECT
+DOMAIN-SUFFIX,cmarket.kejet.net,REJECT
+DOMAIN-SUFFIX,dmacore.kejet.net,REJECT
+DOMAIN-SUFFIX,dmp.kejet.net,REJECT
+DOMAIN-SUFFIX,ec.kejet.net,REJECT
+DOMAIN-SUFFIX,hzdmacore.kejet.net,REJECT
+DOMAIN-SUFFIX,m.kejet.net,REJECT
+DOMAIN-SUFFIX,rtb-p.kejet.net,REJECT
+# Keyrun
+DOMAIN-SUFFIX,keyrun.cn,REJECT
+DOMAIN-SUFFIX,c1.keyrun.cn,REJECT
+DOMAIN-SUFFIX,keyrun.com,REJECT
+# Kissmetrics
+DOMAIN-SUFFIX,kissmetrics.com,REJECT
+# Krux
+DOMAIN-SUFFIX,krux.net,REJECT
+# 酷云互动
+DOMAIN-SUFFIX,config.kuyun.com,REJECT
+DOMAIN-SUFFIX,logonext.tv.kuyun.com,REJECT
+# Kochava
+DOMAIN-SUFFIX,kochava.com,REJECT
+# Leadbolt
+DOMAIN-SUFFIX,leadbolt.net,REJECT
+DOMAIN-SUFFIX,ad.leadbolt.net,REJECT
+DOMAIN-SUFFIX,api.leadbolt.net,REJECT
+DOMAIN-SUFFIX,leadboltads.net,REJECT
+DOMAIN-SUFFIX,ad.leadboltads.net,REJECT
+DOMAIN-SUFFIX,leadboltapps.net,REJECT
+DOMAIN-SUFFIX,ad.leadboltapps.net,REJECT
+DOMAIN-SUFFIX,leadboltmobile.net,REJECT
+DOMAIN-SUFFIX,ad.leadboltmobile.net,REJECT
+# Localytics
+DOMAIN-SUFFIX,localytics.com,REJECT
+# 亿动广告传媒
+DOMAIN-SUFFIX,madserving.com,REJECT
+DOMAIN-SUFFIX,ad.madserving.com,REJECT
+DOMAIN-SUFFIX,adv.madserving.com,REJECT
+DOMAIN-SUFFIX,appsrv1.madserving.com,REJECT
+DOMAIN-SUFFIX,appsrv4.madserving.com,REJECT
+DOMAIN-SUFFIX,clk.madserving.com,REJECT
+DOMAIN-SUFFIX,imp.madserving.com,REJECT
+DOMAIN-SUFFIX,clk.pdb.madserving.com,REJECT
+DOMAIN-SUFFIX,imp.pdb.madserving.com,REJECT
+DOMAIN-SUFFIX,madhouse.cn,REJECT
+# Marketgid
+DOMAIN-SUFFIX,marketgid.com,REJECT
+DOMAIN-SUFFIX,ag-gb.marketgid.com,REJECT
+DOMAIN-SUFFIX,cdn.marketgid.com,REJECT
+DOMAIN-SUFFIX,counter.marketgid.com,REJECT
+DOMAIN-SUFFIX,imgg.marketgid.com,REJECT
+DOMAIN-SUFFIX,jsc.marketgid.com,REJECT
+DOMAIN-SUFFIX,wsp.marketgid.com,REJECT
+# 聚胜万合
+DOMAIN-SUFFIX,mediav.com,REJECT
+# MGID
+DOMAIN-SUFFIX,mgid.com,REJECT
+DOMAIN-SUFFIX,aa-gb.mgid.com,REJECT
+DOMAIN-SUFFIX,ab-gb.mgid.com,REJECT
+DOMAIN-SUFFIX,ac-gb.mgid.com,REJECT
+DOMAIN-SUFFIX,ad-gb.mgid.com,REJECT
+DOMAIN-SUFFIX,ae-gb.mgid.com,REJECT
+DOMAIN-SUFFIX,aj-gb.mgid.com,REJECT
+DOMAIN-SUFFIX,imgg.mgid.com,REJECT
+DOMAIN-SUFFIX,jsc.mgid.com,REJECT
+DOMAIN-SUFFIX,usr.mgid.com,REJECT
+DOMAIN-SUFFIX,aa.goodsblock.mgid.com,REJECT
+DOMAIN-SUFFIX,ab.goodsblock.mgid.com,REJECT
+# Millennial Media
+DOMAIN-SUFFIX,millennialmedia.com,REJECT
+DOMAIN-SUFFIX,cdn.millennialmedia.com,REJECT
+DOMAIN-SUFFIX,images.millennialmedia.com,REJECT
+# Mixpanel
+DOMAIN-SUFFIX,mxpnl.com,REJECT
+# Moat
+DOMAIN-SUFFIX,moatads.com,REJECT
+DOMAIN-SUFFIX,geo.moatads.com,REJECT
+DOMAIN-SUFFIX,js.moatads.com,REJECT
+DOMAIN-SUFFIX,px.moatads.com,REJECT
+DOMAIN-SUFFIX,z.moatads.com,REJECT
+# 创智汇聚
+DOMAIN-SUFFIX,cca.mob.com,REJECT
+DOMAIN-SUFFIX,api.cmt.mob.com,REJECT
+DOMAIN-SUFFIX,c.data.mob.com,REJECT
+DOMAIN-SUFFIX,devs.data.mob.com,REJECT
+DOMAIN-SUFFIX,m.data.mob.com,REJECT
+DOMAIN-SUFFIX,api.exc.mob.com,REJECT
+DOMAIN-SUFFIX,api.share.mob.com,REJECT
+# Mobfox
+DOMAIN-SUFFIX,mobfox.com,REJECT
+DOMAIN-SUFFIX,my.mobfox.com,REJECT
+# 魔窗
+DOMAIN-SUFFIX,magicwindow.cn,REJECT
+# Mathtag
+DOMAIN-KEYWORD,mathtag,REJECT
+DOMAIN-SUFFIX,mathtag.com,REJECT
+DOMAIN-SUFFIX,pixel.mathtag.com,REJECT
+DOMAIN-SUFFIX,sync.mathtag.com,REJECT
+# 艾德思奇（adSage）
+DOMAIN-SUFFIX,mobisage.cn,REJECT
+DOMAIN-SUFFIX,config.mobisage.cn,REJECT
+# MoPub（Twitter 公司旗下的移动广告服务平台）
+DOMAIN-SUFFIX,mopub.com,REJECT
+# NetworkBench (听云)
+DOMAIN-SUFFIX,networkbench.com,REJECT
+# NicoNico
+DOMAIN,ads.nicovideo.jp,REJECT
+# Onetad
+DOMAIN-SUFFIX,onetad.com,REJECT
+DOMAIN-SUFFIX,code11.onetad.com,REJECT
+DOMAIN-SUFFIX,code12.onetad.com,REJECT
+DOMAIN-SUFFIX,pic1.onetad.com,REJECT
+DOMAIN-SUFFIX,pic2.onetad.com,REJECT
+DOMAIN-SUFFIX,pic3.onetad.com,REJECT
+DOMAIN-SUFFIX,pic8.onetad.com,REJECT
+DOMAIN-SUFFIX,ww10.onetad.com,REJECT
+DOMAIN-SUFFIX,ww101.onetad.com,REJECT
+DOMAIN-SUFFIX,ww11.onetad.com,REJECT
+DOMAIN-SUFFIX,ww12.onetad.com,REJECT
+DOMAIN-SUFFIX,ww13.onetad.com,REJECT
+DOMAIN-SUFFIX,ww202.onetad.com,REJECT
+DOMAIN-SUFFIX,ww34.onetad.com,REJECT
+DOMAIN-SUFFIX,ww346.onetad.com,REJECT
+DOMAIN-SUFFIX,ww360.onetad.com,REJECT
+DOMAIN-SUFFIX,ww363.onetad.com,REJECT
+DOMAIN-SUFFIX,ww366.onetad.com,REJECT
+DOMAIN-SUFFIX,ww78.onetad.com,REJECT
+DOMAIN-SUFFIX,ww8.onetad.com,REJECT
+DOMAIN-SUFFIX,ww9.onetad.com,REJECT
+DOMAIN-SUFFIX,wwv.onetad.com,REJECT
+# OpenX
+DOMAIN-SUFFIX,openx.net,REJECT
+# Optimizely
+DOMAIN-SUFFIX,optimizelyapis.com,REJECT
+# Oracle
+DOMAIN-SUFFIX,bluekai.com,REJECT
+# Pagechoice
+DOMAIN-SUFFIX,pagechoice.com,REJECT
+DOMAIN-SUFFIX,pagechoice.net,REJECT
+DOMAIN-SUFFIX,col.pagechoice.net,REJECT
+DOMAIN-SUFFIX,dap.pagechoice.net,REJECT
+DOMAIN-SUFFIX,images.pagechoice.net,REJECT
+DOMAIN-SUFFIX,motu.pagechoice.net,REJECT
+DOMAIN-SUFFIX,sit.pagechoice.net,REJECT
+# Plista
+DOMAIN-SUFFIX,plista.com,REJECT
+DOMAIN-SUFFIX,click-cn.plista.com,REJECT
+DOMAIN-SUFFIX,farm-cn.plista.com,REJECT
+# Pubnative
+DOMAIN-SUFFIX,pubnative.net,REJECT
+# PopAds
+DOMAIN-SUFFIX,popads.net,REJECT
+DOMAIN-SUFFIX,c1.popads.net,REJECT
+DOMAIN-SUFFIX,c2.popads.net,REJECT
+DOMAIN-SUFFIX,serve.popads.net,REJECT
+# PubMatic
+DOMAIN-SUFFIX,pubmatic.com,REJECT
+# Qtmojo
+DOMAIN-SUFFIX,qtmojo.cn,REJECT
+DOMAIN-SUFFIX,1.qtmojo.cn,REJECT
+DOMAIN-SUFFIX,creatim.qtmojo.cn,REJECT
+DOMAIN-SUFFIX,wmcdn.qtmojo.cn,REJECT
+DOMAIN-SUFFIX,qtmojo.com,REJECT
+# Qumi (趣米)
+DOMAIN-SUFFIX,qumi.com,REJECT
+DOMAIN-SUFFIX,apt.qumi.com,REJECT
+DOMAIN-SUFFIX,cut.qumi.com,REJECT
+DOMAIN-SUFFIX,exp.qumi.com,REJECT
+# Quantcast
+DOMAIN-SUFFIX,quantcount.com,REJECT
+DOMAIN-SUFFIX,quantserve.com,REJECT
+DOMAIN-SUFFIX,cms.quantserve.com,REJECT
+DOMAIN-SUFFIX,edge.quantserve.com,REJECT
+DOMAIN-SUFFIX,pixel.quantserve.com,REJECT
+DOMAIN-SUFFIX,secure.quantserve.com,REJECT
+# Rayjump
+DOMAIN-SUFFIX,rayjump.com,REJECT
+DOMAIN-SUFFIX,net.rayjump.com,REJECT
+DOMAIN-SUFFIX,setting.rayjump.com,REJECT
+# Rubicon Project
+DOMAIN-SUFFIX,rubiconproject.com,REJECT
+DOMAIN-SUFFIX,beacon-us-sjc1.rubiconproject.com,REJECT
+DOMAIN-SUFFIX,eus.rubiconproject.com,REJECT
+DOMAIN-SUFFIX,optimized-by.rubiconproject.com,REJECT
+DOMAIN-SUFFIX,pixel.rubiconproject.com,REJECT
+DOMAIN-SUFFIX,secure-assets.rubiconproject.com,REJECT
+DOMAIN-SUFFIX,tap.rubiconproject.com,REJECT
+DOMAIN-SUFFIX,tap-cdn.rubiconproject.com,REJECT
+DOMAIN-SUFFIX,tap-t.rubiconproject.com,REJECT
+DOMAIN-SUFFIX,token.rubiconproject.com,REJECT
+DOMAIN-SUFFIX,usync.aws.rubiconproject.com,REJECT
+# Smart AdServer
+DOMAIN-SUFFIX,smartadserver.com,REJECT
+DOMAIN-SUFFIX,cdn1.smartadserver.com,REJECT
+DOMAIN-SUFFIX,ww251.smartadserver.com,REJECT
+DOMAIN-SUFFIX,ww881.smartadserver.com,REJECT
+DOMAIN-SUFFIX,www6.smartadserver.com,REJECT
+# Snapmobile
+DOMAIN-SUFFIX,snap.snapmobile.asia,REJECT
+DOMAIN-SUFFIX,snapmobileasia.net,REJECT
+DOMAIN-SUFFIX,selfie.snapmobileasia.net,REJECT
+# StatCounter
+DOMAIN-SUFFIX,statcounter.com,REJECT
+DOMAIN-SUFFIX,c.statcounter.com,REJECT
+DOMAIN-SUFFIX,c1.statcounter.com,REJECT
+DOMAIN-SUFFIX,c2.statcounter.com,REJECT
+DOMAIN-SUFFIX,secure.statcounter.com,REJECT
+# Segment
+DOMAIN-SUFFIX,segment.com,REJECT
+DOMAIN-SUFFIX,segment.io,REJECT
+DOMAIN-SUFFIX,cdn-settings.segment.com,REJECT
+DOMAIN-SUFFIX,mobile-service.segment.com,REJECT
+# Sigmob
+DOMAIN-SUFFIX,adservice.sigmob.cn,REJECT
+# Sizmek
+DOMAIN-SUFFIX,serving-sys.com,REJECT
+DOMAIN-SUFFIX,activity.serving-sys.com,REJECT
+DOMAIN-SUFFIX,bs.serving-sys.com,REJECT
+DOMAIN-SUFFIX,bsch.serving-sys.com,REJECT
+DOMAIN-SUFFIX,datacapture.serving-sys.com,REJECT
+DOMAIN-SUFFIX,ds.serving-sys.com,REJECT
+DOMAIN-SUFFIX,ds-ll.serving-sys.com,REJECT
+DOMAIN-SUFFIX,secure-ds.serving-sys.com,REJECT
+DOMAIN-SUFFIX,us.bs.serving-sys.com,REJECT
+# Smaato
+DOMAIN-SUFFIX,smaato.net,REJECT
+# StartApp
+DOMAIN-SUFFIX,startapp.com,REJECT
+DOMAIN-SUFFIX,startappexchange.com,REJECT
+DOMAIN-SUFFIX,startappservice.com,REJECT
+DOMAIN-SUFFIX,lp.startapp.com,REJECT
+DOMAIN-SUFFIX,init.startappexchange.com,REJECT
+DOMAIN-SUFFIX,dts.akamai.startappexchange.com,REJECT
+DOMAIN-SUFFIX,images.startappservice.com,REJECT
+DOMAIN-SUFFIX,req.startappservice.com,REJECT
+# Taptica
+DOMAIN-SUFFIX,clk.taptica.com,REJECT
+# TGBus
+DOMAIN-SUFFIX,vista.tgbusdata.cn,REJECT
+DOMAIN-SUFFIX,vista.tgbus.com,REJECT
+# Touclick
+DOMAIN-SUFFIX,touclick.com,REJECT
+DOMAIN-SUFFIX,cap.touclick.com,REJECT
+DOMAIN-SUFFIX,ver.touclick.com,REJECT
+# Trafficfactory
+DOMAIN-SUFFIX,trafficfactory.biz,REJECT
+DOMAIN-SUFFIX,media.trafficfactory.biz,REJECT
+DOMAIN-SUFFIX,rpc-php.trafficfactory.biz,REJECT
+# Trafficjunky
+DOMAIN-SUFFIX,trafficjunky.com,REJECT
+DOMAIN-SUFFIX,trafficjunky.net,REJECT
+DOMAIN-SUFFIX,media.trafficjunky.net,REJECT
+DOMAIN-SUFFIX,vz-cdn.trafficjunky.net,REJECT
+# TalkingData
+DOMAIN-SUFFIX,talkingdata.com,REJECT
+DOMAIN-SUFFIX,talkingdata.net,REJECT
+DOMAIN-SUFFIX,tenddata.com,REJECT
+DOMAIN-SUFFIX,gaandroid.talkingdata.net,REJECT
+DOMAIN-SUFFIX,tdcv3.talkingdata.net,REJECT
+DOMAIN-SUFFIX,u.talkingdata.net,REJECT
+DOMAIN-SUFFIX,cpatrk.net,REJECT
+# Tapad
+DOMAIN-SUFFIX,tapad.com,REJECT
+DOMAIN-SUFFIX,pixel.tapad.com,REJECT
+# Tapjoy
+DOMAIN-SUFFIX,tapjoy.cn,REJECT
+DOMAIN-SUFFIX,tapjoy.com,REJECT
+DOMAIN-SUFFIX,tapjoyads.com,REJECT
+DOMAIN-SUFFIX,ws.tapjoyads.com,REJECT
+# 推啊 (Tuia)
+DOMAIN-SUFFIX,tuia.cn,REJECT
+DOMAIN-SUFFIX,engine.tuia.cn,REJECT
+DOMAIN-SUFFIX,yun.tuia.cn,REJECT
+# VigLink
+DOMAIN-SUFFIX,viglink.com,REJECT
+DOMAIN-SUFFIX,api.viglink.com,REJECT
+DOMAIN-SUFFIX,cdn.viglink.com,REJECT
+DOMAIN,apicdn.viglink.com,REJECT
+DOMAIN,mc.viglink.com,REJECT
+DOMAIN,ns2.viglink.com,REJECT
+DOMAIN,ns3.viglink.com,REJECT
+DOMAIN,ns4.viglink.com,REJECT
+DOMAIN,qa.viglink.com,REJECT
+# Voiceads
+DOMAIN-SUFFIX,agr.voiceads.cn,REJECT
+DOMAIN-SUFFIX,ws.voiceads.cn,REJECT
+DOMAIN-SUFFIX,voiceads.com,REJECT
+# Vungle
+DOMAIN-SUFFIX,vungle.cn,REJECT
+# Vpon
+DOMAIN-SUFFIX,vpon.com,REJECT
+DOMAIN-SUFFIX,beta.vpon.com,REJECT
+DOMAIN-SUFFIX,biz.vpon.com,REJECT
+DOMAIN-SUFFIX,fw.vpon.com,REJECT
+DOMAIN-SUFFIX,jira.vpon.com,REJECT
+DOMAIN-SUFFIX,m.vpon.com,REJECT
+DOMAIN-SUFFIX,tw.adon.vpon.com,REJECT
+DOMAIN-SUFFIX,tw.api.vpon.com,REJECT
+DOMAIN-SUFFIX,cn.pub.vpon.com,REJECT
+DOMAIN-SUFFIX,tw.pub.vpon.com,REJECT
+# Yandex
+DOMAIN-SUFFIX,st.yandexadexchange.net,REJECT
+DOMAIN-SUFFIX,ads.yandex.com,REJECT
+# Yengo
+DOMAIN-SUFFIX,st.yengo.com,REJECT
+# 亿起发
+DOMAIN-SUFFIX,yiqifa.com,REJECT
+# 优效平台
+DOMAIN-SUFFIX,youxiaoad.com,REJECT
+DOMAIN-SUFFIX,api.youxiaoad.com,REJECT
+DOMAIN-SUFFIX,source.youxiaoad.com,REJECT
+DOMAIN-SUFFIX,ssp.youxiaoad.com,REJECT
+DOMAIN-SUFFIX,sspapi.youxiaoad.com,REJECT
+# 指点传媒
+DOMAIN-SUFFIX,zhidian3g.cn,REJECT
+DOMAIN-SUFFIX,ad.zhidian3g.cn,REJECT
+DOMAIN-SUFFIX,soft.zhidian3g.cn,REJECT
+# 诸葛智能
+DOMAIN,zgsdk.zhugeio.com,REJECT
+# Zedo
+DOMAIN-SUFFIX,zedo.com,REJECT
+DOMAIN-SUFFIX,d8.zedo.com,REJECT
+DOMAIN-SUFFIX,z1.zedo.com,REJECT
 # 多个广告 感谢CtrlMusic🐓分享
 DOMAIN,apis.alenable.com,REJECT
 # hostname = prom.mobile.gome.com.cn
@@ -2034,23 +2539,6 @@ DOMAIN,analytics.tuhu.com,REJECT
 DOMAIN,ta.tuhu.cn,REJECT
 # > 团油
 DOMAIN-KEYWORD,img1.czb365.com,REJECT
-# hostname = images.client.vip.xunlei.com, api-shoulei-ssl.xunlei.com
-DOMAIN-SUFFIX,adsp.xunlei.com,REJECT
-DOMAIN-SUFFIX,static-xl9-ssl.xunlei.com,REJECT
-DOMAIN-SUFFIX,biz.live.xunlei.com,REJECT
-DOMAIN-SUFFIX,ct.niu.xunlei.com,REJECT
-DOMAIN-SUFFIX,mou.niu.xunlei.com,REJECT
-DOMAIN-SUFFIX,scene.vip.xunlei.com,REJECT
-DOMAIN-SUFFIX,tw13b093.sandai.net,REJECT
-DOMAIN-SUFFIX,xlmc.sandai.net,REJECT
-DOMAIN-SUFFIX,cpm.cm.sandai.net,REJECT
-DOMAIN-SUFFIX,master.wap.dphub.sandai.net,REJECT
-DOMAIN-SUFFIX,idx.m.hub.sandai.net,REJECT
-DOMAIN-SUFFIX,liveupdate.mac.sandai.net,REJECT
-DOMAIN-SUFFIX,hub5pn.wap.sandai.net,REJECT
-DOMAIN-SUFFIX,etl.xlmc.sandai.net,REJECT
-DOMAIN-SUFFIX,test.api.xlmc.sandai.net,REJECT
-DOMAIN-SUFFIX,pre.api.tw06.xlmc.sandai.net,REJECT
 # hostname = alt-r.my.com, imgx.jampp.com
 DOMAIN-SUFFIX,tappx.com,REJECT
 DOMAIN-SUFFIX,impression.link,REJECT
@@ -2332,6 +2820,36 @@ DOMAIN-SUFFIX,impservicetest.dictapp.youdao.com,REJECT
 DOMAIN-SUFFIX,clkservice.mail.youdao.com,REJECT
 DOMAIN-SUFFIX,clkservice.union.youdao.com,REJECT
 DOMAIN-SUFFIX,log.yex.youdao.com,REJECT
+# hostname = *.weibo.cn, *.weibo.com, weibo.com
+DOMAIN-SUFFIX,fastimage.uve.weibo.com,REJECT
+DOMAIN-SUFFIX,adimg.vue.weibo.com,REJECT
+DOMAIN-SUFFIX,zymo.mps.weibo.com,REJECT
+DOMAIN-SUFFIX,weibomingzi.com,REJECT
+DOMAIN-SUFFIX,sdkapp.uve.weibo.com,REJECT
+DOMAIN-SUFFIX,promote.biz.weibo.cn,REJECT
+DOMAIN-SUFFIX,gw5.push.mcp.weibo.cn,REJECT
+DOMAIN-SUFFIX,gw6.push.mcp.weibo.cn,REJECT
+DOMAIN-SUFFIX,game.weibo.cn,REJECT
+DOMAIN-SUFFIX,adimg.uve.weibo.com,REJECT
+DOMAIN-SUFFIX,game.weibo.com,REJECT
+DOMAIN-SUFFIX,ads.viber.com,REJECT
+DOMAIN-SUFFIX,ads-d.viber.com,REJECT
+DOMAIN-SUFFIX,ads.aws.viber.com,REJECT
+DOMAIN-SUFFIX,alitui.weibo.com,REJECT
+DOMAIN-SUFFIX,dp.im.weibo.cn,REJECT
+DOMAIN-SUFFIX,biz.weibo.com.cn,REJECT
+DOMAIN-SUFFIX,biz.weibo.com,REJECT
+DOMAIN-SUFFIX,click.uve.weibo.com,REJECT
+DOMAIN-SUFFIX,wax.weibo.com,REJECT
+DOMAIN-SUFFIX,wbapp.uve.weibo.com,REJECT
+DOMAIN-SUFFIX,widget.weibo.com,REJECT
+DOMAIN-SUFFIX,dsp.edm.weibo.cn,REJECT
+DOMAIN-SUFFIX,alitui.weibo.com.cn,REJECT
+DOMAIN-SUFFIX,tui.weibo.com,REJECT
+DOMAIN-SUFFIX,wax.weibo.com.cn,REJECT
+DOMAIN-SUFFIX,ad.weibo.com,REJECT
+# 微博开屏广告预加载
+DOMAIN,bootpreload.uve.weibo.com,REJECT
 # hostname = b.appsimg.com, mapi.appvipshop.com
 DOMAIN-SUFFIX,n-st.vip.com,REJECT
 DOMAIN-SUFFIX,api.union.vip.com,REJECT
@@ -2623,6 +3141,23 @@ DOMAIN-KEYWORD,ossp.voicecloud.cn,REJECT
 DOMAIN-KEYWORD,bj.imp.voiceads.cn,REJECT
 DOMAIN-KEYWORD,m.panda.voiceads.cn,REJECT
 DOMAIN-KEYWORD,iflyad.bj.openstorage.cn,REJECT
+# hostname = images.client.vip.xunlei.com, api-shoulei-ssl.xunlei.com
+DOMAIN-SUFFIX,adsp.xunlei.com,REJECT
+DOMAIN-SUFFIX,static-xl9-ssl.xunlei.com,REJECT
+DOMAIN-SUFFIX,biz.live.xunlei.com,REJECT
+DOMAIN-SUFFIX,ct.niu.xunlei.com,REJECT
+DOMAIN-SUFFIX,mou.niu.xunlei.com,REJECT
+DOMAIN-SUFFIX,scene.vip.xunlei.com,REJECT
+DOMAIN-SUFFIX,tw13b093.sandai.net,REJECT
+DOMAIN-SUFFIX,xlmc.sandai.net,REJECT
+DOMAIN-SUFFIX,cpm.cm.sandai.net,REJECT
+DOMAIN-SUFFIX,master.wap.dphub.sandai.net,REJECT
+DOMAIN-SUFFIX,idx.m.hub.sandai.net,REJECT
+DOMAIN-SUFFIX,liveupdate.mac.sandai.net,REJECT
+DOMAIN-SUFFIX,hub5pn.wap.sandai.net,REJECT
+DOMAIN-SUFFIX,etl.xlmc.sandai.net,REJECT
+DOMAIN-SUFFIX,test.api.xlmc.sandai.net,REJECT
+DOMAIN-SUFFIX,pre.api.tw06.xlmc.sandai.net,REJECT
 # > 亚信科技
 DOMAIN-SUFFIX,ad.asiainfo.com,REJECT
 # hostname = www.cntv.cn
@@ -3024,511 +3559,6 @@ DOMAIN-SUFFIX,bu02.zybang.com,REJECT
 DOMAIN-SUFFIX,adm.myzaker.com,REJECT
 DOMAIN-SUFFIX,ggs.myzaker.com,REJECT
 DOMAIN-SUFFIX,push-android.myzaker.com,REJECT
-# 若有问题自行设置白名单
-DOMAIN-SUFFIX,miaozhen.com,REJECT
-DOMAIN-SUFFIX,ad-sign.byteimg.com,REJECT
-DOMAIN-SUFFIX,tos.pstatp.com,REJECT
-DOMAIN-KEYWORD,asiad.byteactivity,REJECT
-DOMAIN-KEYWORD,pangolin-sdk-toutiao,REJECT
-DOMAIN-KEYWORD,pglstatp-toutiao,REJECT
-DOMAIN-SUFFIX,pangolin.snssdk.com,REJECT
-DOMAIN-SUFFIX,video-cn.snssdk.com,REJECT
-DOMAIN-SUFFIX,getui.com,REJECT
-DOMAIN-SUFFIX,getui.net,REJECT
-DOMAIN-SUFFIX,gepush.com,REJECT
-DOMAIN-SUFFIX,igexin.com,REJECT
-DOMAIN-SUFFIX,log.aliyuncs.com,REJECT
-DOMAIN-SUFFIX,zlsdk.1rtb.net,REJECT
-DOMAIN-SUFFIX,cdntips.net,REJECT
-DOMAIN-SUFFIX,tfogc.com,REJECT
-#DOMAIN-KEYWORD,volc,REJECT
-#host-keyword, volc, reject
-DOMAIN-KEYWORD,umeng,REJECT
-DOMAIN-SUFFIX,1a-1791.com,REJECT
-DOMAIN-SUFFIX,rumble.com,REJECT
-# Ad-Stir
-DOMAIN-SUFFIX,ad-stir.com,REJECT
-# Adadapted
-DOMAIN-SUFFIX,adadapted.com,REJECT
-DOMAIN-SUFFIX,ads.adadapted.com,REJECT
-# AdChina
-DOMAIN-SUFFIX,adchina.com,REJECT
-DOMAIN-SUFFIX,adchina.io,REJECT
-# AddThis
-DOMAIN-SUFFIX,addthis.com,REJECT
-DOMAIN-SUFFIX,addthisedge.com,REJECT
-# Adform
-DOMAIN-KEYWORD,adform,REJECT
-# Adhouyi (广告后台)
-DOMAIN-SUFFIX,ad.adhouyi.cn,REJECT
-DOMAIN-SUFFIX,adhouyi.com,REJECT
-# Adinall
-DOMAIN-SUFFIX,adinall.com,REJECT
-# Adition
-DOMAIN-SUFFIX,ad8.adfarm1.adition.com,REJECT
-DOMAIN-SUFFIX,dsp.adfarm1.adition.com,REJECT
-# Adjust
-DOMAIN-SUFFIX,adjust.io,REJECT
-# Admarvel
-DOMAIN-SUFFIX,admarvel.com,REJECT
-# AdRoll
-DOMAIN-SUFFIX,adroll.com,REJECT
-# Adtaily
-DOMAIN-SUFFIX,adtaily.com,REJECT
-# Adups
-DOMAIN-SUFFIX,fota4.adups.cn,REJECT
-DOMAIN-SUFFIX,adups.com,REJECT
-# Adview
-DOMAIN-SUFFIX,adview.cn,REJECT
-# Adwo
-DOMAIN-SUFFIX,adwo.com,REJECT
-# Adzerk
-DOMAIN-SUFFIX,adzerk.net,REJECT
-# Ad-m.asia
-DOMAIN-SUFFIX,sync-dsp.ad-m.asia,REJECT
-# AdColony
-DOMAIN-SUFFIX,adcolony.com,REJECT
-# AerServ
-DOMAIN-SUFFIX,aerserv.com,REJECT
-# Airpush
-DOMAIN-SUFFIX,airpush.com,REJECT
-# App-Adforce
-DOMAIN-SUFFIX,app-adforce.jp,REJECT
-# Appadhoc
-DOMAIN-SUFFIX,appadhoc.com,REJECT
-DOMAIN-SUFFIX,sdk.appadhoc.com,REJECT
-# AppsFlyer
-DOMAIN-SUFFIX,appsflyer.com,REJECT
-# Appdriver
-DOMAIN-SUFFIX,appdriver.cn,REJECT
-DOMAIN-SUFFIX,appdriver.com.cn,REJECT
-# Cacafly
-DOMAIN-SUFFIX,ad.cacafly.com,REJECT
-DOMAIN-SUFFIX,cacafly.net,REJECT
-# Casale Media
-DOMAIN-SUFFIX,casalemedia.com,REJECT
-DOMAIN-SUFFIX,as.casalemedia.com,REJECT
-DOMAIN-SUFFIX,ssum.casalemedia.com,REJECT
-# Chartboost
-DOMAIN-SUFFIX,chartboost.com,REJECT
-# Clicki
-DOMAIN-SUFFIX,clicki.cn,REJECT
-# CNZZ
-DOMAIN-SUFFIX,cnzz.com,REJECT
-DOMAIN-SUFFIX,s96.cnzz.com,REJECT
-# Criteo
-DOMAIN-SUFFIX,criteo.net,REJECT
-DOMAIN-SUFFIX,criteo.com,REJECT
-DOMAIN-SUFFIX,dis.crieto.com,REJECT
-DOMAIN-SUFFIX,cas.criteo.com,REJECT
-DOMAIN-SUFFIX,dis.criteo.com,REJECT
-DOMAIN-SUFFIX,gum.criteo.com,REJECT
-DOMAIN-SUFFIX,rtax.criteo.com,REJECT
-DOMAIN-SUFFIX,widget.criteo.com,REJECT
-DOMAIN-SUFFIX,dis.us.criteo.com,REJECT
-# comScore
-DOMAIN-SUFFIX,scorecardresearch.com,REJECT
-DOMAIN-SUFFIX,b.scorecardresearch.com,REJECT
-DOMAIN-SUFFIX,sb.scorecardresearch.com,REJECT
-DOMAIN-SUFFIX,udm.scorecardresearch.com,REJECT
-# Dianjoy
-DOMAIN-SUFFIX,dianjoy.com,REJECT
-DOMAIN-SUFFIX,a.dianjoy.com,REJECT
-DOMAIN-SUFFIX,fast-cdn.dianjoy.com,REJECT
-# Dianru
-DOMAIN-SUFFIX,dianru.com,REJECT
-DOMAIN-SUFFIX,api.dianru.com,REJECT
-DOMAIN-SUFFIX,api.android.dianru.com,REJECT
-# dtscout
-DOMAIN-KEYWORD,dtscout,REJECT
-DOMAIN-SUFFIX,dtscout.com,REJECT
-# Exoclick
-DOMAIN-SUFFIX,main.exoclick.com,REJECT
-DOMAIN-SUFFIX,syndication.exoclick.com,REJECT
-# Exosrv
-DOMAIN-SUFFIX,exosrv.com,REJECT
-DOMAIN-SUFFIX,ads.exosrv.com,REJECT
-# Flurry
-DOMAIN-SUFFIX,flurry.com,REJECT
-DOMAIN-SUFFIX,ad.flurry.com,REJECT
-DOMAIN-SUFFIX,adlog.flurry.com,REJECT
-DOMAIN-SUFFIX,proton.flurry.com,REJECT
-DOMAIN-SUFFIX,flurry.cachefly.net,REJECT
-# Guomob (果盟)
-DOMAIN-SUFFIX,guomob.com,REJECT
-# GrowingIO
-DOMAIN-SUFFIX,giocdn.com,REJECT
-DOMAIN-SUFFIX,growingio.com,REJECT
-DOMAIN-SUFFIX,api.growingio.com,REJECT
-DOMAIN-SUFFIX,apihk.growingio.com,REJECT
-DOMAIN-SUFFIX,crashapi.growingio.com,REJECT
-DOMAIN-SUFFIX,t.growingio.com,REJECT
-DOMAIN-SUFFIX,tags.growingio.com,REJECT
-# iClick
-DOMAIN-SUFFIX,mfan.iclick.com.cn,REJECT
-# Innity
-DOMAIN-SUFFIX,innity.com,REJECT
-DOMAIN-SUFFIX,avn.innity.com,REJECT
-DOMAIN-SUFFIX,cast.innity.com,REJECT
-DOMAIN-SUFFIX,innity.net,REJECT
-DOMAIN-SUFFIX,cdn.innity.net,REJECT
-DOMAIN-SUFFIX,cdn.media.innity.net,REJECT
-DOMAIN-SUFFIX,ssl-cdn.media.innity.net,REJECT
-# Inveno
-DOMAIN-SUFFIX,business.inveno.com,REJECT
-DOMAIN-SUFFIX,malacca.inveno.com,REJECT
-DOMAIN-SUFFIX,zuimeitianqi.inveno.com,REJECT
-# InMobi
-DOMAIN-SUFFIX,inmobi.cn,REJECT
-DOMAIN-SUFFIX,inmobicdn.cn,REJECT
-DOMAIN-SUFFIX,inmobi.com,REJECT
-DOMAIN-SUFFIX,inmobi.net,REJECT
-DOMAIN-SUFFIX,inmobicdn.net,REJECT
-# IronSource
-DOMAIN-SUFFIX,ironsrc.com,REJECT
-DOMAIN-SUFFIX,supersonic.com,REJECT
-DOMAIN-SUFFIX,supersonicads.com,REJECT
-# iPinYou (品友互动)
-DOMAIN-SUFFIX,ipinyou.com,REJECT
-# Jesgoo
-DOMAIN-SUFFIX,jesgoo.com,REJECT
-DOMAIN-SUFFIX,cdn.jesgoo.com,REJECT
-DOMAIN-SUFFIX,rcv.jesgoo.com,REJECT
-# JuicyAds
-DOMAIN-SUFFIX,juicyads.com,REJECT
-DOMAIN-SUFFIX,juicyads.in,REJECT
-DOMAIN-SUFFIX,adserver.juicyads.com,REJECT
-DOMAIN-SUFFIX,img.jizzads.com,REJECT
-# Kejet
-DOMAIN-SUFFIX,kejet.com,REJECT
-DOMAIN-SUFFIX,as.kejet.com,REJECT
-DOMAIN-SUFFIX,code.kejet.com,REJECT
-DOMAIN-SUFFIX,dmacore.kejet.com,REJECT
-DOMAIN-SUFFIX,kejet.net,REJECT
-DOMAIN-SUFFIX,as.kejet.net,REJECT
-DOMAIN-SUFFIX,aw.kejet.net,REJECT
-DOMAIN-SUFFIX,ck.kejet.net,REJECT
-DOMAIN-SUFFIX,cmarket.kejet.net,REJECT
-DOMAIN-SUFFIX,dmacore.kejet.net,REJECT
-DOMAIN-SUFFIX,dmp.kejet.net,REJECT
-DOMAIN-SUFFIX,ec.kejet.net,REJECT
-DOMAIN-SUFFIX,hzdmacore.kejet.net,REJECT
-DOMAIN-SUFFIX,m.kejet.net,REJECT
-DOMAIN-SUFFIX,rtb-p.kejet.net,REJECT
-# Keyrun
-DOMAIN-SUFFIX,keyrun.cn,REJECT
-DOMAIN-SUFFIX,c1.keyrun.cn,REJECT
-DOMAIN-SUFFIX,keyrun.com,REJECT
-# Kissmetrics
-DOMAIN-SUFFIX,kissmetrics.com,REJECT
-# Krux
-DOMAIN-SUFFIX,krux.net,REJECT
-# 酷云互动
-DOMAIN-SUFFIX,config.kuyun.com,REJECT
-DOMAIN-SUFFIX,logonext.tv.kuyun.com,REJECT
-# Kochava
-DOMAIN-SUFFIX,kochava.com,REJECT
-# Leadbolt
-DOMAIN-SUFFIX,leadbolt.net,REJECT
-DOMAIN-SUFFIX,ad.leadbolt.net,REJECT
-DOMAIN-SUFFIX,api.leadbolt.net,REJECT
-DOMAIN-SUFFIX,leadboltads.net,REJECT
-DOMAIN-SUFFIX,ad.leadboltads.net,REJECT
-DOMAIN-SUFFIX,leadboltapps.net,REJECT
-DOMAIN-SUFFIX,ad.leadboltapps.net,REJECT
-DOMAIN-SUFFIX,leadboltmobile.net,REJECT
-DOMAIN-SUFFIX,ad.leadboltmobile.net,REJECT
-# Localytics
-DOMAIN-SUFFIX,localytics.com,REJECT
-# 亿动广告传媒
-DOMAIN-SUFFIX,madserving.com,REJECT
-DOMAIN-SUFFIX,ad.madserving.com,REJECT
-DOMAIN-SUFFIX,adv.madserving.com,REJECT
-DOMAIN-SUFFIX,appsrv1.madserving.com,REJECT
-DOMAIN-SUFFIX,appsrv4.madserving.com,REJECT
-DOMAIN-SUFFIX,clk.madserving.com,REJECT
-DOMAIN-SUFFIX,imp.madserving.com,REJECT
-DOMAIN-SUFFIX,clk.pdb.madserving.com,REJECT
-DOMAIN-SUFFIX,imp.pdb.madserving.com,REJECT
-DOMAIN-SUFFIX,madhouse.cn,REJECT
-# Marketgid
-DOMAIN-SUFFIX,marketgid.com,REJECT
-DOMAIN-SUFFIX,ag-gb.marketgid.com,REJECT
-DOMAIN-SUFFIX,cdn.marketgid.com,REJECT
-DOMAIN-SUFFIX,counter.marketgid.com,REJECT
-DOMAIN-SUFFIX,imgg.marketgid.com,REJECT
-DOMAIN-SUFFIX,jsc.marketgid.com,REJECT
-DOMAIN-SUFFIX,wsp.marketgid.com,REJECT
-# 聚胜万合
-DOMAIN-SUFFIX,mediav.com,REJECT
-# MGID
-DOMAIN-SUFFIX,mgid.com,REJECT
-DOMAIN-SUFFIX,aa-gb.mgid.com,REJECT
-DOMAIN-SUFFIX,ab-gb.mgid.com,REJECT
-DOMAIN-SUFFIX,ac-gb.mgid.com,REJECT
-DOMAIN-SUFFIX,ad-gb.mgid.com,REJECT
-DOMAIN-SUFFIX,ae-gb.mgid.com,REJECT
-DOMAIN-SUFFIX,aj-gb.mgid.com,REJECT
-DOMAIN-SUFFIX,imgg.mgid.com,REJECT
-DOMAIN-SUFFIX,jsc.mgid.com,REJECT
-DOMAIN-SUFFIX,usr.mgid.com,REJECT
-DOMAIN-SUFFIX,aa.goodsblock.mgid.com,REJECT
-DOMAIN-SUFFIX,ab.goodsblock.mgid.com,REJECT
-# Millennial Media
-DOMAIN-SUFFIX,millennialmedia.com,REJECT
-DOMAIN-SUFFIX,cdn.millennialmedia.com,REJECT
-DOMAIN-SUFFIX,images.millennialmedia.com,REJECT
-# Mixpanel
-DOMAIN-SUFFIX,mxpnl.com,REJECT
-# Moat
-DOMAIN-SUFFIX,moatads.com,REJECT
-DOMAIN-SUFFIX,geo.moatads.com,REJECT
-DOMAIN-SUFFIX,js.moatads.com,REJECT
-DOMAIN-SUFFIX,px.moatads.com,REJECT
-DOMAIN-SUFFIX,z.moatads.com,REJECT
-# 创智汇聚
-DOMAIN-SUFFIX,cca.mob.com,REJECT
-DOMAIN-SUFFIX,api.cmt.mob.com,REJECT
-DOMAIN-SUFFIX,c.data.mob.com,REJECT
-DOMAIN-SUFFIX,devs.data.mob.com,REJECT
-DOMAIN-SUFFIX,m.data.mob.com,REJECT
-DOMAIN-SUFFIX,api.exc.mob.com,REJECT
-DOMAIN-SUFFIX,api.share.mob.com,REJECT
-# Mobfox
-DOMAIN-SUFFIX,mobfox.com,REJECT
-DOMAIN-SUFFIX,my.mobfox.com,REJECT
-# 魔窗
-DOMAIN-SUFFIX,magicwindow.cn,REJECT
-# Mathtag
-DOMAIN-KEYWORD,mathtag,REJECT
-DOMAIN-SUFFIX,mathtag.com,REJECT
-DOMAIN-SUFFIX,pixel.mathtag.com,REJECT
-DOMAIN-SUFFIX,sync.mathtag.com,REJECT
-# 艾德思奇（adSage）
-DOMAIN-SUFFIX,mobisage.cn,REJECT
-DOMAIN-SUFFIX,config.mobisage.cn,REJECT
-# MoPub（Twitter 公司旗下的移动广告服务平台）
-DOMAIN-SUFFIX,mopub.com,REJECT
-# NetworkBench (听云)
-DOMAIN-SUFFIX,networkbench.com,REJECT
-# NicoNico
-DOMAIN,ads.nicovideo.jp,REJECT
-# Onetad
-DOMAIN-SUFFIX,onetad.com,REJECT
-DOMAIN-SUFFIX,code11.onetad.com,REJECT
-DOMAIN-SUFFIX,code12.onetad.com,REJECT
-DOMAIN-SUFFIX,pic1.onetad.com,REJECT
-DOMAIN-SUFFIX,pic2.onetad.com,REJECT
-DOMAIN-SUFFIX,pic3.onetad.com,REJECT
-DOMAIN-SUFFIX,pic8.onetad.com,REJECT
-DOMAIN-SUFFIX,ww10.onetad.com,REJECT
-DOMAIN-SUFFIX,ww101.onetad.com,REJECT
-DOMAIN-SUFFIX,ww11.onetad.com,REJECT
-DOMAIN-SUFFIX,ww12.onetad.com,REJECT
-DOMAIN-SUFFIX,ww13.onetad.com,REJECT
-DOMAIN-SUFFIX,ww202.onetad.com,REJECT
-DOMAIN-SUFFIX,ww34.onetad.com,REJECT
-DOMAIN-SUFFIX,ww346.onetad.com,REJECT
-DOMAIN-SUFFIX,ww360.onetad.com,REJECT
-DOMAIN-SUFFIX,ww363.onetad.com,REJECT
-DOMAIN-SUFFIX,ww366.onetad.com,REJECT
-DOMAIN-SUFFIX,ww78.onetad.com,REJECT
-DOMAIN-SUFFIX,ww8.onetad.com,REJECT
-DOMAIN-SUFFIX,ww9.onetad.com,REJECT
-DOMAIN-SUFFIX,wwv.onetad.com,REJECT
-# OpenX
-DOMAIN-SUFFIX,openx.net,REJECT
-# Optimizely
-DOMAIN-SUFFIX,optimizelyapis.com,REJECT
-# Oracle
-DOMAIN-SUFFIX,bluekai.com,REJECT
-# Pagechoice
-DOMAIN-SUFFIX,pagechoice.com,REJECT
-DOMAIN-SUFFIX,pagechoice.net,REJECT
-DOMAIN-SUFFIX,col.pagechoice.net,REJECT
-DOMAIN-SUFFIX,dap.pagechoice.net,REJECT
-DOMAIN-SUFFIX,images.pagechoice.net,REJECT
-DOMAIN-SUFFIX,motu.pagechoice.net,REJECT
-DOMAIN-SUFFIX,sit.pagechoice.net,REJECT
-# Plista
-DOMAIN-SUFFIX,plista.com,REJECT
-DOMAIN-SUFFIX,click-cn.plista.com,REJECT
-DOMAIN-SUFFIX,farm-cn.plista.com,REJECT
-# Pubnative
-DOMAIN-SUFFIX,pubnative.net,REJECT
-# PopAds
-DOMAIN-SUFFIX,popads.net,REJECT
-DOMAIN-SUFFIX,c1.popads.net,REJECT
-DOMAIN-SUFFIX,c2.popads.net,REJECT
-DOMAIN-SUFFIX,serve.popads.net,REJECT
-# PubMatic
-DOMAIN-SUFFIX,pubmatic.com,REJECT
-# Qtmojo
-DOMAIN-SUFFIX,qtmojo.cn,REJECT
-DOMAIN-SUFFIX,1.qtmojo.cn,REJECT
-DOMAIN-SUFFIX,creatim.qtmojo.cn,REJECT
-DOMAIN-SUFFIX,wmcdn.qtmojo.cn,REJECT
-DOMAIN-SUFFIX,qtmojo.com,REJECT
-# Qumi (趣米)
-DOMAIN-SUFFIX,qumi.com,REJECT
-DOMAIN-SUFFIX,apt.qumi.com,REJECT
-DOMAIN-SUFFIX,cut.qumi.com,REJECT
-DOMAIN-SUFFIX,exp.qumi.com,REJECT
-# Quantcast
-DOMAIN-SUFFIX,quantcount.com,REJECT
-DOMAIN-SUFFIX,quantserve.com,REJECT
-DOMAIN-SUFFIX,cms.quantserve.com,REJECT
-DOMAIN-SUFFIX,edge.quantserve.com,REJECT
-DOMAIN-SUFFIX,pixel.quantserve.com,REJECT
-DOMAIN-SUFFIX,secure.quantserve.com,REJECT
-# Rayjump
-DOMAIN-SUFFIX,rayjump.com,REJECT
-DOMAIN-SUFFIX,net.rayjump.com,REJECT
-DOMAIN-SUFFIX,setting.rayjump.com,REJECT
-# Rubicon Project
-DOMAIN-SUFFIX,rubiconproject.com,REJECT
-DOMAIN-SUFFIX,beacon-us-sjc1.rubiconproject.com,REJECT
-DOMAIN-SUFFIX,eus.rubiconproject.com,REJECT
-DOMAIN-SUFFIX,optimized-by.rubiconproject.com,REJECT
-DOMAIN-SUFFIX,pixel.rubiconproject.com,REJECT
-DOMAIN-SUFFIX,secure-assets.rubiconproject.com,REJECT
-DOMAIN-SUFFIX,tap.rubiconproject.com,REJECT
-DOMAIN-SUFFIX,tap-cdn.rubiconproject.com,REJECT
-DOMAIN-SUFFIX,tap-t.rubiconproject.com,REJECT
-DOMAIN-SUFFIX,token.rubiconproject.com,REJECT
-DOMAIN-SUFFIX,usync.aws.rubiconproject.com,REJECT
-# Smart AdServer
-DOMAIN-SUFFIX,smartadserver.com,REJECT
-DOMAIN-SUFFIX,cdn1.smartadserver.com,REJECT
-DOMAIN-SUFFIX,ww251.smartadserver.com,REJECT
-DOMAIN-SUFFIX,ww881.smartadserver.com,REJECT
-DOMAIN-SUFFIX,www6.smartadserver.com,REJECT
-# Snapmobile
-DOMAIN-SUFFIX,snap.snapmobile.asia,REJECT
-DOMAIN-SUFFIX,snapmobileasia.net,REJECT
-DOMAIN-SUFFIX,selfie.snapmobileasia.net,REJECT
-# StatCounter
-DOMAIN-SUFFIX,statcounter.com,REJECT
-DOMAIN-SUFFIX,c.statcounter.com,REJECT
-DOMAIN-SUFFIX,c1.statcounter.com,REJECT
-DOMAIN-SUFFIX,c2.statcounter.com,REJECT
-DOMAIN-SUFFIX,secure.statcounter.com,REJECT
-# Segment
-DOMAIN-SUFFIX,segment.com,REJECT
-DOMAIN-SUFFIX,segment.io,REJECT
-DOMAIN-SUFFIX,cdn-settings.segment.com,REJECT
-DOMAIN-SUFFIX,mobile-service.segment.com,REJECT
-# Sigmob
-DOMAIN-SUFFIX,adservice.sigmob.cn,REJECT
-# Sizmek
-DOMAIN-SUFFIX,serving-sys.com,REJECT
-DOMAIN-SUFFIX,activity.serving-sys.com,REJECT
-DOMAIN-SUFFIX,bs.serving-sys.com,REJECT
-DOMAIN-SUFFIX,bsch.serving-sys.com,REJECT
-DOMAIN-SUFFIX,datacapture.serving-sys.com,REJECT
-DOMAIN-SUFFIX,ds.serving-sys.com,REJECT
-DOMAIN-SUFFIX,ds-ll.serving-sys.com,REJECT
-DOMAIN-SUFFIX,secure-ds.serving-sys.com,REJECT
-DOMAIN-SUFFIX,us.bs.serving-sys.com,REJECT
-# Smaato
-DOMAIN-SUFFIX,smaato.net,REJECT
-# StartApp
-DOMAIN-SUFFIX,startapp.com,REJECT
-DOMAIN-SUFFIX,startappexchange.com,REJECT
-DOMAIN-SUFFIX,startappservice.com,REJECT
-DOMAIN-SUFFIX,lp.startapp.com,REJECT
-DOMAIN-SUFFIX,init.startappexchange.com,REJECT
-DOMAIN-SUFFIX,dts.akamai.startappexchange.com,REJECT
-DOMAIN-SUFFIX,images.startappservice.com,REJECT
-DOMAIN-SUFFIX,req.startappservice.com,REJECT
-# Taptica
-DOMAIN-SUFFIX,clk.taptica.com,REJECT
-# TGBus
-DOMAIN-SUFFIX,vista.tgbusdata.cn,REJECT
-DOMAIN-SUFFIX,vista.tgbus.com,REJECT
-# Touclick
-DOMAIN-SUFFIX,touclick.com,REJECT
-DOMAIN-SUFFIX,cap.touclick.com,REJECT
-DOMAIN-SUFFIX,ver.touclick.com,REJECT
-# Trafficfactory
-DOMAIN-SUFFIX,trafficfactory.biz,REJECT
-DOMAIN-SUFFIX,media.trafficfactory.biz,REJECT
-DOMAIN-SUFFIX,rpc-php.trafficfactory.biz,REJECT
-# Trafficjunky
-DOMAIN-SUFFIX,trafficjunky.com,REJECT
-DOMAIN-SUFFIX,trafficjunky.net,REJECT
-DOMAIN-SUFFIX,media.trafficjunky.net,REJECT
-DOMAIN-SUFFIX,vz-cdn.trafficjunky.net,REJECT
-# TalkingData
-DOMAIN-SUFFIX,talkingdata.com,REJECT
-DOMAIN-SUFFIX,talkingdata.net,REJECT
-DOMAIN-SUFFIX,tenddata.com,REJECT
-DOMAIN-SUFFIX,gaandroid.talkingdata.net,REJECT
-DOMAIN-SUFFIX,tdcv3.talkingdata.net,REJECT
-DOMAIN-SUFFIX,u.talkingdata.net,REJECT
-DOMAIN-SUFFIX,cpatrk.net,REJECT
-# Tapad
-DOMAIN-SUFFIX,tapad.com,REJECT
-DOMAIN-SUFFIX,pixel.tapad.com,REJECT
-# Tapjoy
-DOMAIN-SUFFIX,tapjoy.cn,REJECT
-DOMAIN-SUFFIX,tapjoy.com,REJECT
-DOMAIN-SUFFIX,tapjoyads.com,REJECT
-DOMAIN-SUFFIX,ws.tapjoyads.com,REJECT
-# 推啊 (Tuia)
-DOMAIN-SUFFIX,tuia.cn,REJECT
-DOMAIN-SUFFIX,engine.tuia.cn,REJECT
-DOMAIN-SUFFIX,yun.tuia.cn,REJECT
-# VigLink
-DOMAIN-SUFFIX,viglink.com,REJECT
-DOMAIN-SUFFIX,api.viglink.com,REJECT
-DOMAIN-SUFFIX,cdn.viglink.com,REJECT
-DOMAIN,apicdn.viglink.com,REJECT
-DOMAIN,mc.viglink.com,REJECT
-DOMAIN,ns2.viglink.com,REJECT
-DOMAIN,ns3.viglink.com,REJECT
-DOMAIN,ns4.viglink.com,REJECT
-DOMAIN,qa.viglink.com,REJECT
-# Voiceads
-DOMAIN-SUFFIX,agr.voiceads.cn,REJECT
-DOMAIN-SUFFIX,ws.voiceads.cn,REJECT
-DOMAIN-SUFFIX,voiceads.com,REJECT
-# Vungle
-DOMAIN-SUFFIX,vungle.cn,REJECT
-# Vpon
-DOMAIN-SUFFIX,vpon.com,REJECT
-DOMAIN-SUFFIX,beta.vpon.com,REJECT
-DOMAIN-SUFFIX,biz.vpon.com,REJECT
-DOMAIN-SUFFIX,fw.vpon.com,REJECT
-DOMAIN-SUFFIX,jira.vpon.com,REJECT
-DOMAIN-SUFFIX,m.vpon.com,REJECT
-DOMAIN-SUFFIX,tw.adon.vpon.com,REJECT
-DOMAIN-SUFFIX,tw.api.vpon.com,REJECT
-DOMAIN-SUFFIX,cn.pub.vpon.com,REJECT
-DOMAIN-SUFFIX,tw.pub.vpon.com,REJECT
-# Yandex
-DOMAIN-SUFFIX,st.yandexadexchange.net,REJECT
-DOMAIN-SUFFIX,ads.yandex.com,REJECT
-# Yengo
-DOMAIN-SUFFIX,st.yengo.com,REJECT
-# 亿起发
-DOMAIN-SUFFIX,yiqifa.com,REJECT
-# 优效平台
-DOMAIN-SUFFIX,youxiaoad.com,REJECT
-DOMAIN-SUFFIX,api.youxiaoad.com,REJECT
-DOMAIN-SUFFIX,source.youxiaoad.com,REJECT
-DOMAIN-SUFFIX,ssp.youxiaoad.com,REJECT
-DOMAIN-SUFFIX,sspapi.youxiaoad.com,REJECT
-# 指点传媒
-DOMAIN-SUFFIX,zhidian3g.cn,REJECT
-DOMAIN-SUFFIX,ad.zhidian3g.cn,REJECT
-DOMAIN-SUFFIX,soft.zhidian3g.cn,REJECT
-# 诸葛智能
-DOMAIN,zgsdk.zhugeio.com,REJECT
-# Zedo
-DOMAIN-SUFFIX,zedo.com,REJECT
-DOMAIN-SUFFIX,d8.zedo.com,REJECT
-DOMAIN-SUFFIX,z1.zedo.com,REJECT
 
 [URL Rewrite]
 #^https?:\/\/gab\.122\.gov\.cn\/eapp\/m\/sysquery - reject
@@ -3695,6 +3725,8 @@ DOMAIN-SUFFIX,z1.zedo.com,REJECT
 ^https?:\/\/apps\.api\.ke\.com\/config\/config\/(bootpage|getactivityconfig) - reject
 # hostname = channel.beitaichufang.com
 ^https?:\/\/channel\.beitaichufang\.com\/channel\/api\/v\d\/promote\/ios\/start\/page - reject
+# hostname = img0*.benlailife.com
+^https?:\/\/img0[1-9]{1}\.benlailife\.com\/AppHomePageImage\/upload\/files\/.*.jpg - reject-200
 # hostname = pan-api.bitqiu.com
 ^https?:\/\/pan-api\.bitqiu\.com\/activity\/getPromoteGuide - reject
 # 首页开屏
@@ -3725,12 +3757,6 @@ DOMAIN-SUFFIX,z1.zedo.com,REJECT
 ^https?:\/\/bodianimgcdn\.kuwo\.cn\/images\/198c0b313fe9e53b03240c7b30b4acc9 - reject-dict
 # hostname = api.sfacg.com
 ^https?:\/\/api\.sfacg\.com\/ioscfg - reject
-# 开屏广告
-^https?:\/\/lens\.leoao\.com\/lens\/conduct\/app\/rpc\/v2\/com\.lefit\.dubbo\.cms\.api\.front\.AppAdvertisingFrontService\/getAppAdvertisingNew - reject-dict
-^https?:\/\/lens\.leoao\.com\/lens\/conduct\/app\/rpc\/v2\/com\.lefit\.dubbo\.cms\.api\.bff\.ClientFrontFacade\/queryHomeMiddleInfo - reject-dict
-^https?:\/\/lens\.leoao\.com\/lens\/conduct\/app\/rpc\/v2\/com\.lefit\.dubbo\.cms\.api\.front\.AdvertiseConfigFrontService\/getAdvertiseConfigNew - reject-dict
-# hostname = cdn-xyk-app.bankofbeijing.com.cn
-^https?:\/\/cdn-xyk-app\.bankofbeijing\.com\.cn\/cdn\/resource\/image\/advertise - reject-200
 # 主页推荐直播 
 ^https?:\/\/social\.blued\.cn\/users\/recommend - reject-dict
 # 未登录时个人界面广告
@@ -4006,6 +4032,8 @@ http:\/\/ad\.myfriday\.cn\/d\/json\/1\.1 - reject
 # hostname = cdn.133.cn, jt.rsscc.com, jp.rsscc.com
 ^https?:\/\/cdn\.133\.cn\/md\/gtgj\/.+\/.+720x1280 - reject-dict
 ^https?:\/\/[a-z]*\.rsscc\.com\/[a-z]*\/adver - reject
+# hostname = qiye.gaoding.com
+^https:\/\/qiye\.gaoding\.com\/api\/v3\/oc\/v2\/delivery-pits\/ios-splash\/ - reject-dict
 # 如开启可自行添加主机名
 ^https?:\/\/v\.icbc\.com\.cn\/userfiles\/Resources\/WAP\/advertisement\/ - reject-200
 # hostname = yun.tuitiger.com, mi.gdt.qq.com, open.e.kuaishou.com
@@ -4287,6 +4315,10 @@ https?:\/\/awg\.enmonster\.com\/apa\/(advert\/demand\/home\/poster|index\/advert
 ^https?:\/\/tbgapplet\.carlsberg\.asia\/tuborg\/banner\/(loading|index) - reject-dict
 # hostname = dl-cu-hz.lechange.cn
 ^https:\/\/dl-cu-hz\.lechange\.cn\/oms-online\/advertisementPush - reject
+# 开屏广告
+^https?:\/\/lens\.leoao\.com\/lens\/conduct\/app\/rpc\/v2\/com\.lefit\.dubbo\.cms\.api\.front\.AppAdvertisingFrontService\/getAppAdvertisingNew - reject-dict
+^https?:\/\/lens\.leoao\.com\/lens\/conduct\/app\/rpc\/v2\/com\.lefit\.dubbo\.cms\.api\.bff\.ClientFrontFacade\/queryHomeMiddleInfo - reject-dict
+^https?:\/\/lens\.leoao\.com\/lens\/conduct\/app\/rpc\/v2\/com\.lefit\.dubbo\.cms\.api\.front\.AdvertiseConfigFrontService\/getAdvertiseConfigNew - reject-dict
 ^https?:\/\/api\.club\.lenovo\.cn\/common\/open_ad - reject
 # app开屏
 ^https:\/\/abcapi\.lenovoimage\.com\/v1\/promote\/startup - reject-dict
@@ -4443,16 +4475,20 @@ http:\/\/dili.sqcosmos.com\/jiekou\/endpage\/ad - reject-dict
 ^https?:\/\/common-sc\.miguvideo\.com\/videoActivity\/activityList\/ - reject-dict
 ^https?:\/\/ggx.+\.miguvideo\.com\/request\/sdk.+[^?]*$ - reject-dict
 ^https?:\/\/ggic\d+.miguvideo\.com\/ad\/ - reject-dict
+# hostname = apiwz.midukanshu.com
+^https?:\/\/apiwz\.midukanshu\.com\/advert\/getPopup$ - reject
+^https?:\/\/apiwz\.midukanshu\.com\/advert\/treasureInfo$ - reject
+^https?:\/\/apiwz\.midukanshu\.com\/config\/getAds$ - reject
 ^https?:\/\/home\.mi\.com\/cgi-op\/api\/v1\/recommendation\/(banner|carousel\/banners|myTab|openingBanner) - reject-dict
 ^https?:\/\/home\.mi\.com\/cgi-op\/api\/v1\/resource\/realtime\/openingBanner - reject-dict
+# hostname = upload-bbs.mihoyo.com
+^https?:\/\/upload-bbs\.mihoyo\.com\/upload\/202[2-9]{1}\/[0-9]{2}\/[0-9]{2}\/[a-z0-9]{32}_[a-z0-9]{19}\.(jpg|png)$ - reject-200
 # hostname = b-api.ins.miaopai.com
 ^https?:\/\/b-api\.ins\.miaopai\.com\/\d\/ad/ - reject
 ^https?:\/\/www\.cmbc\.com\.cn\/m\/image\/loadingpage\/ - reject-200
 ^https?:\/\/www\.cmbc\.com\.cn\/m\/image\/banner\/.*.png - reject-200
 # hostname = api.mgzf.com
 ^https?:\/\/api\.mgzf\.com\/renter-operation\/home\/startHomePage - reject
-# hostname = rs.creditcard.cmbc.com.cn
-^https?://rs.creditcard.cmbc.com.cn/mmc/img/126f35586ece469aa2daf2e451ba7b4d.jpg - reject-200
 # hostname = dispatcher.camera360.com
 ^https?:\/\/dispatcher\.camera360\.com\/api\/v\d\/list$ - reject
 # hostname = www.nfmovies.com
@@ -4615,6 +4651,8 @@ https://access.mypikpak.com/access_controller/v1/area_accessible - reject
 ^https?:\/\/client\.qunar\.com\/pitcher-proxy\?(?:[^#?&]+&)*qrt=p_splashAd - reject
 # hostname = fmapp.chinafamilymart.com.cn
 ^https?:\/\/fmapp\.chinafamilymart\.com\.cn\/api\/app\/biz\/base\/appversion\/latest - reject
+# hostname = rs.creditcard.cmbc.com.cn
+^https?://rs.creditcard.cmbc.com.cn/mmc/img/126f35586ece469aa2daf2e451ba7b4d.jpg - reject-200
 # hostname = y.gtimg.cn
 ^https?:\/\/y\.gtimg\.cn\/music\/common\/\/upload\/kg_ad\/.+?\d{3,4}x\d{4} - reject-200
 # 感谢【梭哈 All in】分享
@@ -4896,8 +4934,6 @@ https://ios.sspai.com/api/v3/recommend/page/get\?(?:[^#?&]+&)*ad.*ios_home_modal
 ^https?:\/\/m\.tuniu\.com\/api\/operation\/splash\/ - reject-200
 # 去开屏广告 需要重装
 ^https?:\/\/m\.pvp\.xoyo\.com\/conf\/server-mapping - reject-dict
-^https?:\/\/images\.client\.vip\.xunlei\.com\/.+?\/advert\/ - reject-200
-^https?:\/\/api-shoulei-ssl\.xunlei\.com\/flowhub\/v\d\/slots:batchGet - reject-200
 ^https?:\/\/alt-r\.my\.com\/mobile - reject-dict
 ^https?:\/\/imgx\.jampp\.com\/imgsrv\/tn - reject-img
 # 开屏广告 感谢【TEXAS】分享
@@ -4919,10 +4955,6 @@ https://ios.sspai.com/api/v3/recommend/page/get\?(?:[^#?&]+&)*ad.*ios_home_modal
 ^https?://pagead2.googleadservices.com/pagead/adview - reject
 # hostname = open3.vistastory.com
 ^https?:\/\/open3\.vistastory\.com\/v\d\/api\/inde/loading_ad - reject-200
-# hostname = img0*.benlailife.com
-^https?:\/\/img0[1-9]{1}\.benlailife\.com\/AppHomePageImage\/upload\/files\/.*.jpg - reject-200
-# hostname = qiye.gaoding.com
-^https:\/\/qiye\.gaoding\.com\/api\/v3\/oc\/v2\/delivery-pits\/ios-splash\/ - reject-dict
 # 开屏广告
 ^https?:\/\/api\.wmpvp\.com\/api\/v\d\/config\/promote - reject
 # 移除开屏
@@ -4996,6 +5028,22 @@ https?:\/\/interface\d?\.music\.163.com\/w?e?api\/(search\/(chart|default|rcmd\/
 https?:\/\/interface\d?\.music\.163.com\/eapi\/(mlivestream\/entrance\/playpage|link\/(position\/show\/strategy|scene\/show)|ios\/version|v\d\/content\/exposure\/comment\/banner) - reject-dict
 #host-suffix, aoodoo.weiphone.com
 ^https?:\/\/api\.wfdata\.club\/v\d\/yesfeng\/(infoCenterAd|yesList) - reject
+# 微博轻享版热搜词
+^https?:\/\/weibointl\.api\.weibo\.cn\/portal\.php\?(?:[^#?&]+&)*a=get_searching_info - reject-dict
+# 私信中绿洲的擦边诱导推广
+^https:\/\/weibointl\.api\.weibo\.cn\/portal\.php\?(?:[^#?&]+&)*a=treehole&auth= - reject-dict
+^https:\/\/m?api\.weibo\.c(n|om)\/2\/!\/huati\/discovery_home_bottom_channels - reject-dict
+^https:\/\/m?api\.weibo\.c(n|om)\/2\/!\/chaohua\/discovery\/home_bottom\/switch - reject-dict
+^https:\/\/m?api\.weibo\.c(n|om)\/2\/!\/was\/finder\/searchbarchange\? - reject-dict
+^https:\/\/m?api\.weibo\.c(n|om)\/2\/push\/info\? - reject-dict
+# 屏蔽首页左上角每日的弹窗tips
+^https?:\/\/m?api\.weibo\.c(n|om)\/\d/push/daily - reject-dict
+# 超话按钮的提示
+^https?:\/\/m?api\.weibo\.c(n|om)\/2\/!\/huati\/discovery_home_bottom_getdotinfo - reject
+# 删除微博开屏广告 - cherish
+^https?:\/\/bootrealtime\.uve\.weibo\.com\/v\d\/ad\/realtime - reject-dict
+^https?:\/\/bootpreload\.uve\.weibo\.com\/v\d\/ad\/preload - reject-dict
+^https?:\/\/sdkapp\.uve\.weibo\.com\/interface\/sdk\/(get-lbs-cell-info\.php|sdkconfig\.php) - reject-dict
 # hostname = thor.weidian.com
 ^https?:\/\/thor\.weidian\.com\/ares\/home\.splash - reject-200
 # 微信公众号去除商品推广
@@ -5025,12 +5073,6 @@ https?:\/\/interface\d?\.music\.163.com\/eapi\/(mlivestream\/entrance\/playpage|
 ^https?:\/\/cds\.wifi188\.com\/feeds\.sec - reject-dict
 # hostname = ios.wps.cn, mobile-pic.cache.iciba.com
 ^https?:\/\/ios\.wps\.cn\/ad-statistics-service - reject
-# hostname = apiwz.midukanshu.com
-^https?:\/\/apiwz\.midukanshu\.com\/advert\/getPopup$ - reject
-^https?:\/\/apiwz\.midukanshu\.com\/advert\/treasureInfo$ - reject
-^https?:\/\/apiwz\.midukanshu\.com\/config\/getAds$ - reject
-# hostname = upload-bbs.mihoyo.com
-^https?:\/\/upload-bbs\.mihoyo\.com\/upload\/202[2-9]{1}\/[0-9]{2}\/[0-9]{2}\/[a-z0-9]{32}_[a-z0-9]{19}\.(jpg|png)$ - reject-200
 # 开屏广告
 ^https:\/\/mobileapi\.xiamenair\.com\/mobile-starter - reject
 # hostname = lchttpapi.xczim.com
@@ -5236,6 +5278,8 @@ https://mgesq.api.mgtv.com/v2/user/center/icon - reject-dict
 ^https:\/\/api\.xueqiu\.com\/livestream\/structure\/live\/hotCard\.json - reject-dict
 # hostname = imeclient.openspeech.cn
 ^https?:\/\/imeclient\.openspeech\.cn\/adservice\/ - reject-200
+^https?:\/\/images\.client\.vip\.xunlei\.com\/.+?\/advert\/ - reject-200
+^https?:\/\/api-shoulei-ssl\.xunlei\.com\/flowhub\/v\d\/slots:batchGet - reject-200
 # hostname = portal-xunyou.qingcdn.com
 ^https?:\/\/portal-xunyou\.qingcdn\.com\/api\/v\d\/ios\/ads\/ - reject-200
 ^https?:\/\/portal-xunyou\.qingcdn\.com\/api\/v\d\/ios\/configs\/(?>splash_ad|ad_urls) - reject-200
@@ -5362,6 +5406,8 @@ https://.+\.gamersky.com/v1/statisticAd - reject-dict
 ^https?:\/\/djcapp\.game\.qq\.com\/daoju\/igw\/main\/\?(?:[^#?&]+&)*_service=welink\.ad\.list&_ret_key=result&site_set - reject-200
 # 我的横幅广告
 ^https?:\/\/quanguo\.mygolbs\.com:8081\/MyBusServer\/servlet\/MyGoServer\.HttpPool\.HttpHandlerServlet - reject-200
+# hostname = cdn-xyk-app.bankofbeijing.com.cn
+^https?:\/\/cdn-xyk-app\.bankofbeijing\.com\.cn\/cdn\/resource\/image\/advertise - reject-200
 # 开屏广告
 ^https?:\/\/vapp\.tmuyun\.com\/api\/app_start_page\/list\/new - reject-dict
 # 开屏广告
@@ -5516,6 +5562,7 @@ http-response-jq ^https:\/\/az2-api-js\.gifshow\.com\/rest\/n\/user\/profile\/v2
 http-response-jq http:\/\/dili.sqcosmos.com\/jiekou\/mains\/p\d+.html '.album |= map(select(.id != "4154" and .id != "4165"))'
 http-response-jq ^https:\/\/j1\.pupuapi\.com\/client\/notification\/message_center\/unread_number '.data = []'
 http-response-jq ^https?:\/\/misc-api-prd-mx\.wandafilm\.com\/commend\/common_banner_batch\.api '.data.objects["OpenAPP-&-FlashAD"] = [] | .data.objects["InTheaters-&-BoxAD"] = []'
+#http-response-jq ^https?:\/\/m?api\.weibo\.c(n|om)\/2\/cardlist\? 'del(.items[] | select(.category == "group"))'
 http-response-jq ^https:\/\/(mobile|mobilehera|mobwsa)\.ximalaya\.com\/discovery-feed\/v\d\/mix\/ '.heData |= map(select(.item.list[].bizType != "SceneListenCard"))'
 http-response-jq ^https:\/\/(mobile|mobilehera|mobwsa)\.ximalaya\.com\/discovery-category\/customCategories\/ '.categoryList |= map(.itemList |= map(select(.title | test("直播|123狂欢节|SVIP"; "i") | not))) | .customCategoryList |= map(select(.title | test("直播|123狂欢节|SVIP"; "i") | not))'
 http-response-jq #^https:\/\/(mobile|mobilehera|mobwsa)\.ximalaya\.com\/football-portal\/diff2\/batch\? url 'delpaths([["json","ad"]])'
@@ -5545,6 +5592,13 @@ http-response-jq ^https?:\/\/oneapp-api\.faw-vw\.com\/content\/(collection\/getC
 http-response-jq http:\/\/.+\.gamersky.com/.+/lists/getListElements '.listElements |= map(select(has("adCategory") | not))'
 
 [Map Local]
+# 热门视频 | 热推荐
+^https?:\/\/api\.weibo\.cn\/\d\/(cardlist\?(?:[^#?&]+&)*v_f=\d|ad\/weibointl\?) data-type=file data="https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/template/reject-dict.json"
+
+^https?:\/\/weibointl\.api\.weibo\.cn\/portal\.php\?(?:[^#?&]+&)*a=hot_search_users data-type=file data="https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/template/reject-dict.json"
+
+^https?:\/\/weibointl\.api\.weibo\.cn\/portal\.php\?(?:[^#?&]+&)*a=get_coopen_ads data-type=file data="https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/template/reject-dict.json"
+
 #^https:\/\/(m|mwsa)\.ximalaya\.com\/community\/square\/v\d\/stream\? data-type=text data="{"data":{"cards":[{"content":{},"type":"RECOMMENDS"}]},"ret":0}" header="Content-Type:application/json"
 
 [Script]
@@ -6026,6 +6080,64 @@ wyy = type=http-response, pattern=https?:\/\/(ipv4|interface\d?)\.music\.163\.co
 
 wyy = type=http-response, pattern=https?:\/\/(ipv4|interface\d?)\.music\.163\.com\/e?api\/user\/follow\/users\/mixed\/get, script-path=https://github.com/ifflagged/Seyoulala/raw/main/Modules/JS/fmz200/rewrite/wyy.js, requires-body=true, max-size=-1, timeout=60
 
+# 趋势页 | 开屏广告 | 用户中心 | 热搜置顶 | 我的页面 尊享专属 | 瀑布流去广告
+weibo_lite = type=http-response, pattern=^https?:\/\/weibointl\.api\.weibo\.cn\/portal\.php\?(ct=(feed&a=trends|user&a=get_searching_info)|a=(get_coopen_ads|user_center|search_topic|open_app&auth|icon_center)), script-path=https://github.com/ifflagged/Seyoulala/raw/main/Modules/JS/fmz200/rewrite/weibo_lite.js, requires-body=true, max-size=-1, timeout=60
+
+weibo_lite = type=http-response, pattern=^https?:\/\/api\.weibo\.cn\/\d\/statuses\/.*timeline, script-path=https://github.com/ifflagged/Seyoulala/raw/main/Modules/JS/fmz200/rewrite/weibo_lite.js, requires-body=true, max-size=-1, timeout=60
+
+weibo_lite = type=http-response, pattern=^https?:\/\/sdkapp\.uve\.weibo\.com\/interface\/sdk\/sdkad\.php, script-path=https://github.com/ifflagged/Seyoulala/raw/main/Modules/JS/fmz200/rewrite/weibo_lite.js, requires-body=true, max-size=-1, timeout=60
+
+# 似乎没用的请求，收集用户信息
+req_replace_body = type=http-request, pattern=^https?:\/\/m?api\.weibo\.c(n|om)\/2\/(push\/active|client\/addlog_batch|ad\/preload), script-path=https://github.com/ifflagged/Seyoulala/raw/main/Modules/JS/fmz200/rewrite/req_replace_body.js, requires-body=true, max-size=-1, timeout=60
+
+# 微博移除发现页广告
+weibo_ads = type=http-response, pattern=^https?:\/\/m?api\.weibo\.c(n|om)\/2\/search\/(finder|container_timeline|container_discover)\?, script-path=https://github.com/ifflagged/Seyoulala/raw/main/Modules/JS/fmz200/rewrite/weibo_ads.js, requires-body=true, max-size=-1, timeout=60
+
+# 微博热搜页面广告
+weibo_ads = type=http-response, pattern=^https?:\/\/m?api\.weibo\.c(n|om)\/2\/(page|flowpage)\?, script-path=https://github.com/ifflagged/Seyoulala/raw/main/Modules/JS/fmz200/rewrite/weibo_ads.js, requires-body=true, max-size=-1, timeout=60
+
+# 微博话题页面广告
+weibo_ads = type=http-response, pattern=^https?:\/\/m?api\.weibo\.c(n|om)\/2\/searchall\?, script-path=https://github.com/ifflagged/Seyoulala/raw/main/Modules/JS/fmz200/rewrite/weibo_ads.js, requires-body=true, max-size=-1, timeout=60
+
+# 微博超话页面广告
+weibo_ads = type=http-response, pattern=^https?:\/\/m?api\.weibo\.c(n|om)\/2\/statuses\/container_timeline_topicpage\?, script-path=https://github.com/ifflagged/Seyoulala/raw/main/Modules/JS/fmz200/rewrite/weibo_ads.js, requires-body=true, max-size=-1, timeout=60
+
+# 微博超话tab页净化
+weibo_ads = type=http-response, pattern=^https?:\/\/m?api\.weibo\.c(n|om)\/2\/statuses\/container_timeline_topic\?, script-path=https://github.com/ifflagged/Seyoulala/raw/main/Modules/JS/fmz200/rewrite/weibo_ads.js, requires-body=true, max-size=-1, timeout=60
+
+# 微博详情页面广告
+weibo_ads = type=http-response, pattern=^https?:\/\/m?api\.weibo\.c(n|om)\/2\/statuses\/extend\?, script-path=https://github.com/ifflagged/Seyoulala/raw/main/Modules/JS/fmz200/rewrite/weibo_ads.js, requires-body=true, max-size=-1, timeout=60
+
+weibo_ads = type=http-response, pattern=^https?:\/\/m?api\.weibo\.c(n|om)\/2\/statuses\/container_detail\?, script-path=https://github.com/ifflagged/Seyoulala/raw/main/Modules/JS/fmz200/rewrite/weibo_ads.js, requires-body=true, max-size=-1, timeout=60
+
+# 微博最顶部的tab页分组
+weibo_ads = type=http-response, pattern=^https?:\/\/m?api\.weibo\.c(n|om)\/2\/groups\/allgroups\/v2, script-path=https://github.com/ifflagged/Seyoulala/raw/main/Modules/JS/fmz200/rewrite/weibo_ads.js, requires-body=true, max-size=-1, timeout=60
+
+# 微博评论区广告
+weibo_ads = type=http-response, pattern=^https?:\/\/m?api\.weibo\.c(n|om)\/2\/comments\/mix_comments\?, script-path=https://github.com/ifflagged/Seyoulala/raw/main/Modules/JS/fmz200/rewrite/weibo_ads.js, requires-body=true, max-size=-1, timeout=60
+
+weibo_ads = type=http-response, pattern=^https?:\/\/m?api\.weibo\.c(n|om)\/2\/statuses\/(container_detail_comment|container_detail_mix)\?, script-path=https://github.com/ifflagged/Seyoulala/raw/main/Modules/JS/fmz200/rewrite/weibo_ads.js, requires-body=true, max-size=-1, timeout=60
+
+# 转发区广告
+weibo_ads = type=http-response, pattern=^https?:\/\/m?api\.weibo\.c(n|om)\/2\/statuses\/container_detail_forward\?, script-path=https://github.com/ifflagged/Seyoulala/raw/main/Modules/JS/fmz200/rewrite/weibo_ads.js, requires-body=true, max-size=-1, timeout=60
+
+# 微博去广告以及去除各部分推广模块 - cherish
+weibo_main = type=http-response, pattern=^https?:\/\/m?api\.weibo\.c(n|om)/2/(cardlist|searchall|page|messageflow|statuses/(unread_)?friends(/|_)timeline|groups/timeline|statuses/(container_timeline|container_timeline_hot|unread_hot_timeline|extend|video_mixtimeline|repost_timeline)|profile/(me|container_timeline)|video/(community_tab|remind_info|tiny_stream_video_list)|checkin/show|(\!/)?live/media_homelist|comments/build_comments|container/get_item), script-path=https://github.com/ifflagged/Seyoulala/raw/main/Modules/JS/fmz200/rewrite/weibo_main.js, requires-body=true, max-size=-1, timeout=60
+
+weibo_launch = type=http-response, pattern=^https?:\/\/(sdk|wb)app\.uve\.weibo\.com(/interface/sdk/sdkad.php|/wbapplua/wbpullad.lua), script-path=https://github.com/ifflagged/Seyoulala/raw/main/Modules/JS/fmz200/rewrite/weibo_launch.js, requires-body=true, max-size=-1, timeout=60
+
+# 自定义tab皮肤
+weibo_main = type=http-response, pattern=^https?:\/\/api\.weibo\.c(n|om)\/2\/!\/client\/light_skin, script-path=https://github.com/ifflagged/Seyoulala/raw/main/Modules/JS/fmz200/rewrite/weibo_main.js, requires-body=true, max-size=-1, timeout=60
+
+# 非会员设置tab皮肤 - cherish
+weibo_main = type=http-response, pattern=^https?:\/\/new\.vip\.weibo\.c(n|om)\/littleskin\/preview, script-path=https://github.com/ifflagged/Seyoulala/raw/main/Modules/JS/fmz200/rewrite/weibo_main.js, requires-body=true, max-size=-1, timeout=60
+
+# 解锁微博会员APP图标
+weibo_vip = type=http-response, pattern=^https?:\/\/new\.vip\.weibo\.c(n|om)/aj/appicon/list, script-path=https://github.com/ifflagged/Seyoulala/raw/main/Modules/JS/fmz200/rewrite/weibo_vip.js, requires-body=true, max-size=-1, timeout=60
+
+# 奥运奖牌榜横幅广告
+#replaceBody = type=http-response, pattern=^https:\/\/datumogs\.sports\.weibo\.c(n|om)\/wb\/api\/medal\/all\?, script-path=https://github.com/ifflagged/Seyoulala/raw/main/Modules/JS/fmz200/rewrite/replace-body.js, requires-body=true, max-size=-1, timeout=30, argument=%22Banner%22%3A%5C%5B.%2B%5C%5D-%3E%22Banner%22%3A%5B%5D
+
 # 公众号文章下方广告
 replaceBody = type=http-response, pattern=^https?:\/\/mp\.weixin\.qq\.com\/mp\/getappmsgad, script-path=https://github.com/ifflagged/Seyoulala/raw/main/Modules/JS/fmz200/rewrite/replace-body.js, requires-body=true, max-size=-1, timeout=30, argument=advertisement-%3Efmz200
 
@@ -6104,6 +6216,9 @@ xiaotucc = type=http-response, pattern=^https?:\/\/mapi\.xiaotucc\.com\/(mall\/m
 # 我的页推广
 usmile = type=http-response, pattern=^https?:\/\/www\.myusmile\.online\/user\/plaqueTopic\/selectByType, script-path=https://github.com/ifflagged/Seyoulala/raw/main/Modules/JS/fmz200/rewrite/usmile.js, requires-body=true, max-size=-1, timeout=60
 
+# hostname = x.com
+X_ads = type=http-response, pattern=^https?:\/\/x\.com\/i\/api\/graphql\/[^\/]+\/(HomeTimeline|HomeLatestTimeline|TweetDetail), script-path=https://github.com/ifflagged/Seyoulala/raw/main/Modules/JS/fmz200/rewrite/X_ads.js, requires-body=true, max-size=-1, timeout=60
+
 # 播放详情页,首页信息流,顶部tab,我的页面,评论区
 cnftp = type=http-response, pattern=^https?:\/\/acs\.youku\.com\/gw\/mtop\.youku\.columbus\.(gateway\.new\.execute|home\.feed|home\.query|uc\.query|ycp\.query), script-path=https://github.com/ifflagged/Seyoulala/raw/main/Modules/JS/fmz200/rewrite/cnftp.js, requires-body=true, max-size=-1, timeout=60
 
@@ -6181,5 +6296,5 @@ zhuanzhuan = type=http-response, pattern=^https?:\/\/app\.zhuanzhuan\.com\/zz\/t
 replaceBody = type=http-response, pattern=^https?:\/\/app\.zhuanzhuan\.com\/zz\/v2\/zzinfoshow\/getchoicegoodsinfos, script-path=https://github.com/ifflagged/Seyoulala/raw/main/Modules/JS/fmz200/rewrite/replace-body.js, requires-body=true, max-size=-1, timeout=30, argument=infoData-%3Efmz200
 
 [MITM]
-hostname = %APPEND% gab.122.gov.cn, ad.12306.cn, api.21jingji.com, tianqi.2345.com, ad.life.360.cn, gateway.36kr.com, evs.500.com, api.u51.com, vip7.fzwdyy.cn, *.qyfxgd.cn, *.weilai555.com, *.ecoliving168.com, *.58cdn.com.cn, app.58.com, aes.acfun.cn, api-new.app.acfun.cn, gw.aihuishou.com, api.bjxkhc.com, b2baifanfan.baidu.com, manager.aiqiangua.com, list-app-m.i4.cn, mapi.txcmapp.com, icc.one, acs.m.taobao.com, heic.alicdn.com, guide-acs.m.taobao.com, poplayer.template.alibaba.com, api.alipan.com, member.alipan.com, api-cslp-emt.amazon.cn, www.ahzs10000.com, interface.aomiapp.com, sso.ifanr.com, www.onstar.com.cn, api.shanghaionstar.com, -i.vip.iqiyi.com, *.iqiyi.com, cache.bydauto.com.cn, aimg.babytreeimg.com, plough.babytree.com, mapiweb.babytree.com, go.babytree.com, www.baidu.com, fcvbjbcebos.baidu.com, cover.baidu.com, baichuan.baidu.com, api*.tuisong.baidu.com, afd.baidu.com, mobads.baidu.com, issuecdn.baidupcs.com, update.pan.baidu.com, sa*.tuisong.baidu.com, m.baidu.com, sofire.baidu.com, r6.mo.baidu.com, res.mi.baidu.com, mime.baidu.com, mbd.baidu.com, dss0.bdstatic.com, tb1.bdstatic.com, tb2.bdstatic.com, ss0.bdstatic.com, gss0.bdstatic.com, newclient.map.baidu.com, pan.baidu.com, ndstatic.cdn.bcebos.com, staticsns.cdn.bcebos.com, fc-video.cdn.bcebos.com, rp.hpplay.cn, tiebac.baidu.com, appwk.baidu.com, mres.aibank.com, www.banyuetanapp.com, cdnmobibank.bankofbeijing.com.cn, apps.api.ke.com, gateway.shouqiev.com, channel.beitaichufang.com, iapi.bishijie.com, pan-api.bitqiu.com, manga.bilibili.com, i*.hdslb.com, www.binance.info, www.yingwangtech.net, www.binance.com, social.blued.cn, bd-api.kuwo.cn, h5app.kuwo.cn, bodianimgcdn.kuwo.cn, api.boohee.com, bohe.sfo-tx-shanghai-01.saas.sensorsdata.cn, lego.boohee.com, status.boohee.com, api.sfacg.com, lens.leoao.com, res.pizzahut.com.cn, cdn-xyk-app.bankofbeijing.com.cn, app-gw.csdn.net, gw.csdn.net, api.caijingmobile.com, api3.cls.cn, cn-acs.m.cainiao.com, amdc.m.taobao.com, wrapper.cyapi.cn, api.caiyunapp.com, starplucker.cyapi.cn, gg.caixin.com, ptmpcap.caocaokeji.cn, cap.caocaokeji.cn, fintechappdr.cgws.com, 182.92.244.70, ad.myfriday.cn, ios-api.lucklyworld.com, learn.chaoxing.com, pic1.chelaile.net.cn, api.chelaile.net.cn, atrace.chelaile.net.cn, web.chelaile.net.cn, cdn.*.chelaileapp.cn, gw.chuangkit.com, app.hbooker.com, clubmed.bd.clubmedmnp.com, beta-api.crunchyroll.com, js-ad.ayximgs.com, ap.dongqiudi.com, app.ceair.com, se-api.djiits.com, dudian-oss.oss-cn-shenzhen.aliyuncs.com, imagepc.ctaiot.com, delivery-api.imdada.cn, sdk.alibaba.com.ailbaba.me, adservice.sigmob.cn, ssp.dzh.com.cn, e.dangdang.com, api.dangdang.com, mapi.dangdang.com, appdmkj.5idream.net, app.dewu.com, cdn.poizon.com, capis*.didapinche.com, adx-cn.anythinktech.com, www.didapinche.com, pt-starimg.didistatic.com, omgup*.xiaojukeji.com, res.xiaojukeji.com, common.diditaxi.com.cn, hd.xiaojukeji.com, freight.xiaojukeji.com, daijia.kuaidadi.com, ct.xiaojukeji.com, conf.diditaxi.com.cn, as.xiaojukeji.com, img.ddrk.me, ddrk.me, app.95598pay.com, 103.37.155.60, *.dianping.com, img.meituan.net, p.meituan.com, rms.meituan.com, www.dpfile.com, awp-assets.meituan.net, s3plus.meituan.net, p*.meituan.net, ddplus.meituan.net, api.gaoqingdianshi.com, cdn.dianshihome.com, app-v1.ecoliving168.com, img.admobile.top, webcdn.m.qq.com, *.pglstatp-toutiao.com, api.htp.ad-scope.com.cn, appgw.ddpai.com, init.sms.mob.com, apphw.ddpai.com, maicai.api.ddxq.mobi, gw.api.ddxq.mobi, user.api.ddxq.mobi, gw.alicdn.com, img.alicdn.com, dxy.com, dq.dxy.cn, emdcadvertise.eastmoney.com, api.gamer.com.tw, ump.sz.creditcard.ecitic.com, m.creditcard.ecitic.com, api.douban.com, daoyu.sdo.com, rtbapi.douyucdn.cn, staticlive.douyucdn.cn, capi.douyucdn.cn, douyucdn.cn, ec.ems.com.cn, ump.ems.com.cn, elemecdn.com, fuss10.elemecdn.com, cube.elemecdn.com, www1.elecfans.com, nr-op.elemecdn.com, cdn-evone-ceph.echargenet.com, pic.edaijia.cn, static.95508.com, gateway-api.dushu365.com, l*.51fanli.net, *.pangolin-sdk-toutiao.com, *.pangolin-sdk-toutiao.*, *.pstatp.com, *.pstatp.com.*, *.pglstatp-toutiao.com.*, gurd.snssdk.com, gurd.snssdk.com.*, i-lq.snssdk.com, i-lq.snssdk.com.*, *default.ixigua.com, api.flydigi.com, app.flymodem.com.cn, tiku.fenbi.com, fm.fenqile.com, external.fcbox.com, dsp.fcbox.com, consumer.fcbox.com, rtm.fcbox.com, dsa-mfp.fengshows.cn, api.fengshows.com, mobile.flightradar24.com, ecloud.tppension.cntaiping.com, apis.folidaymall.com, api*.futunn.com, app.variflight.com, m*.amap.com, optimus-ads.amap.com, amap-aos-info-nogw.amap.com, mobile.cebbank.com, yghsh.cebbank.com, mps.95508.com, gha.ghac.cn, gsp.gacmotor.com, zone.guiderank-app.com, cdn.133.cn, jt.rsscc.com, jp.rsscc.com, prom.mobile.gome.com.cn, api.gongkaoleida.com, yun.tuitiger.com, mi.gdt.qq.com, open.e.kuaishou.com, pagead2.googlesyndication.com, kano.guahao.cn, app.wy.guahao.com, awg.enmonster.com, aag.enmonster.com, guanyu.longfor.com, mbank.grcbank.com, dl.app.gtja.com, dl*.app.gtja.com, v.icbc.com.cn, pv.elife.icbc.com.cn, elife.icbc.com.cn, fuwu.nhsa.gov.cn, gugongmini.dpm.org.cn, m.prod.app.hsbcfts.com.cn, emisdatacenteraws.hafoo.com, hmbaby.simshine.cn, *.townmalls.cn, www.haixue.com, service.haiersmarthomes.com, gfp.veta.naver.com, api.hanju.koudaibaobao.com, home.umetrip.com, discardrp.umetrip.com, startup.umetrip.com, oss.umetrip.com, m.ibuscloud.com, ads.iconntech.com, smkmp.96225.com, api.haohaozhu.cn, notch.qdaily.com, app3.qdaily.com, open.fitdays.cn, hfapp-service.qweather.net, promote-trx.helipay.com, acs-m.freshippo.com, api.hengdianfilm.com, fbchina.flipchina.cn, api.touker.com, static.creditcard.hxb.com.cn, cmsapi.wifi8.com, cmsfile.wifi8.com, interface.hstong.com, res.hongyibo.com.cn, api4.bybutter.com, appapi.huazhu.com, hweb-hotel.huazhu.com, hweb-manager.huazhu.com, mcsp.cloudpnr.com, saas-ad.cloudpnr.com, api.huomao.com, games.mobileapi.hupu.com, du.hupucdn.com, i*.hoopchina.com.cn, goblin.hupu.com, api-ad-product.huxiu.com, cdn.wup.huya.com, business.msstatic.com, cdnfile1.msstatic.com, live-ads.huya.com, api-one-wscn.awtmt.com, api.wallstreetcn.com, napi.ithome.com, www.i3zh.com, mbank5.jsbchina.cn, cdn.jlbank.com.cn, yunbusiness.ccb.com, g.alicdn.com, waimai-guide.ele.me, api.m.jd.com, dns.jd.com, router-app-api.jdcloud.com, m.360buyimg.com, bdsp-x.jd.com, dsp-x.jd.com, ms.jr.jd.com, appconf.mail.163.com, support.you.163.com, jdread-api.jd.com, www.gcores.com, explorer.tratao.com, *.kakamobi.cn, smart.789.image.mucang.cn, richmanrules.ksedt.com, api.jxedt.com, richmanapi.jxedt.com, img.gdoil.cn, api.tipsoon.com, s.jiediankeji.com, img.jiemian.com, booking.bestwehotel.com, api.sogaha.cn, p*.pstatp.com, jad-api.jin10.com, jiucaigongshe.oss-cn-beijing.aliyuncs.com, dict-mobile.iciba.com, mobile-pic.cache.iciba.com, service.iciba.com, *.kingsoft-office-service.com, api-access.pangolin-sdk-toutiao.com, api.coolapk.com, res.kfc.com.cn, bp-api.bestv.com.cn, bp-api.bestv.cn, api.vistopia.com.cn, open3.vistastory.com, api.gotokeep.com, kad.gotokeep.com, static1.keepcdn.com, pocketuni.net, cdn.kuaidi100.com, p.kuaidi100.com, api.kkmh.com, az4-api.ksapisrv.com, az4-api-idc.ksapisrv.com, az2-api.ksapisrv.com, az2-api-idc.ksapisrv.com, apissl.gifshow.com, apissl.ksapisrv.com, az2-api-js.gifshow.com, az2-live.ksapisrv.com, audiobookpay.kuwo.cn, mgxhtj.kuwo.cn, nmobi.kuwo.cn, searchrecterm.kuwo.cn, musicpay.kuwo.cn, vip1.kuwo.cn, www.oschina.net, open-cms-api.uc.cn, open-cms-api.quark.cn, cdn-oss.00bang.cn, api.00bang.cn, mobile.laichon.com, shop.laichon.com, mobile-api.imlaidian.com, api.laifeng.com, gmp.lakala.com, wallet.lakala.com, tk.lanjiyin.com.cn, tagit.hyhuo.com, 118.178.214.118, dapis.mting.info, display.wting.info, ios.lantouzi.com, tbgapplet.carlsberg.asia, dl-cu-hz.lechange.cn, api.club.lenovo.cn, abcapi.lenovoimage.com, helper.2bulu.com, api-ac.liepin.com, api-wanda.liepin.com, a.line.me, ad.line-scdn.net, w.line.me, gw.line.naver.jp, lan.line.me, buy.line.me, crs-event.line.me, obs.line-scdn.net, d.line-scdn.net, scdn.line-apps.com, sch.line.me, static.line-scdn.net, nelo2-col.linecorp.com, uts-front.line-apps.com, cix.line-apps.com, legy.line-apps.com, ec-bot-obs.line-scdn.net, app.aa-ab.com, ad.lofter.com, images.pinduoduo.com, lofter.lf127.net, order-app-api.lbdj.com, plt.yorentown.com, lawsonapi.yorentown.com, www.iyingdi.cn, www.1314zhilv.com, api.internetofcity.cn, www.cmbc.com.cn, rs.creditcard.cmbc.com.cn, dispatcher.camera360.com, mada-travel.17u.cn, ebk.17u.cn, app.api.versa-ai.com, static01.versa-ai.com, qimg.cdnmama.com, mapi.mafengwo.cn, creditcardapp.bankcomm.cn, creditcardapp.bankcomm.com, creditcard.bankcomm.cn, creditcard.bankcomm.com, sfo.mddcloud.com.cn, mob.mddcloud.com.cn, toblog.ctobsnssdk.com, t-dsp.pinduoduo.com, mobads-pre-config.cdn.bcebos.com, sdk1xyajs.data.kuiniuca.com, conf-darwin.xycdn.com, *.ubixioe.com, open.taou.com, h3.open.taou.com, mangaapi.manhuaren.com, *mangaapi.manhuaren.*, *.mgtv.com, app.missevan.com, p0.pipi.cn, api.mcd.cn, api.bevol.com, j-image.missfresh.cn, capi.mwee.cn, mea.meitudata.com, adui.tg.meitu.com, flowplus.meituan.net, cdb.meituan.com, peisongapi.meituan.com, x.seeyouyima.com, axxd.xmseeyouyima.com, b-api.ins.miaopai.com, ggc.miguvideo.com, public-deliver9.miguvideo.com, display*-sc.miguvideo.com, recommend-dy.miguvideo.com, app-sc.miguvideo.com, common-sc.miguvideo.com, ggx*.miguvideo.com, ggic*.miguvideo.com, home.mi.com, api.mgzf.com, midc.cdn-static.abchina.com.cn, enjoy.cdn-static.abchina.com, 3g.csair.com, blog.nilbt.com, www.nfmovies.com, api.nj.nbtv.cn, gateway.benewtech.cn, ntt-app.benewtech.cn, oxadmin.cp.com.cn, v3.wufazhuce.com, app.api.d3yuiw4.com, api.21ec74.com, slapi.oray.net, supportda.ofo.com, ma.ofo.com, activity2.api.ofo.com, 103.91.210.141, adapi.izuiyou.com, *.pipix.com, pss.txffp.com, appapi.caiyicloud.com, api.pinduoduo.com, api.yangkeduo.com, mobile.yangkeduo.com, iobs.pingan.com.cn, hcz-member.pingan.com.cn, cdn.sdb.com.cn, pacdn.m.stock.pingan.com, mobile.1qianbao.com, image.spdbccc.com.cn, j1.pupuapi.com, image.pushplus.plus, www.pushplus.plus, lban.spdb.com.cn, wap.spdb.com.cn, adpai.thepaper.cn, access.mypikpak.com, img01.51jobcdn.com, appapi.51job*.com, cupid.51job*.com, adproxy.autohome.com.cn, app2.autoimg.cn, fmapp.chinafamilymart.com.cn, facade-api.black-unique.com, us.l.qq.com, y.gtimg.cn, m.qianbao.qq.com, qidian.qpic.cn, mage.if.qidian.com, magev6.if.qidian.com, webapi.qmai.cn, miniapp.qmai.cn, open.e.kuaishou.cn, api-access.pangolin-sdk-toutiao-b.com, api-access.pangolin-sdk-toutiao1.com, api-cfg.wtzw.com, p1-lm.adukwai.com, lf-cdn-tos.bytescm.com, webcast-open.douyin.com, ether-pack.pangolin-sdk-toutiao.com, api-access.pangolin-sdk-toutiao?.com, sf*-fe-tos.pglstatp-toutiao.com, api.qbb6.com, open.qyer.com, media.qyer.com, a.qiumibao.com, iqushangwang.8quan.com, qde.qunar.com, homefront.qunar.com, client.qunar.com, capi.lkcoffee.com, ecapi.lkcoffee.com, m.lkcoffee.com, img0*.luckincoffeecdn.com, oneapph5.dongfeng-nissan.com.cn, app.peopleapp.com, stat.peopleapp.com, adstatic.peopleapp.com, dyncdn.me, gql.reddit.com, gql-fed.reddit.com, api.rr.tv, cms.daydaycook.com.cn, api.daydaycook.com.cn, app.meruki.cn, app.homeinns.com, api.mos.csvw.com, mapi.sfbest.com, ccsp-egmas.sf-express.com, ucmp.sf-express.com, mcs-mimp-web.sf-express.com, homepage-api.smzdm.com, haojia-api.smzdm.com, app-api.smzdm.com, user-api.smzdm.com, article-api.smzdm.com, qianbao.smzdm.com, s-api.smzdm.com, haojia.m.smzdm.com, api-sams.walmartmobile.cn, apis.lifeweek.com.cn, api.huachenjie.com, ad.shunchangzhixing.com, zlsdk.1rtb.net, api.gameplus.qq.com, ios.sspai.com, editor.sm.cn, ecard.shenzhentong.com, img01.10101111cdn.com, www.ymm56.com, sh-gateway.shihuo.cn, static.shihuocdn.cn, gw-passenger.01zhuanche.com, img.yun.01zhuanche, ut2.shuqistat.com, dsp.toutiao.com, sf3-be-pack.pglstatp-toutiao.com, sq.sljkj.com, ocean.shuqireader.com, img-tailor.11222.cn, message.shuqireader.com, feedback.uc.cn, *.shuqireader.com, 101.91.69.26, service.4gtv.tv, mapi.sichuanair.com, business-cdn.shouji.sogou.com, ios.sogou.com, android.sogou.com, h5api.sginput.qq.com, *.souhu.com, wxs-weixin.sd.zhumanggroup.com, 47.110.187.87, ssp.soulapp.cn, chat-live.soulapp.cn, api-account.soulapp.cn, api-global.soulapp.me, api-a.soulapp.cn, api-pay.soulapp.cn, gateway-mobile-gray.soulapp.cn, api-chat.soulapp.cn, post.soulapp.cn, api-user.soulapp.cn, spclient.wg.spotify.com, *spclient.spotify.com, api.shenyin.name, api.sodalife.xyz, api.bwton.com, szdmobile.suzhou.gov.cn, mpcs.suning.com, image.suning.com, luckman.suning.com, mrobot.pconline.com.cn, mrobot.pcauto.com.cn, agent-count.pconline.com.cn, ga-album-cdnqn.52tt.com, www.tailgdd.com, alt-r.my.com, imgx.jampp.com, bid.adview.cn, api.taptapdada.com, btrace.qq.com, api2.helper.qq.com, *.beacon.qq.com, lives.l.qq.com, imgcache.qq.com, mtteve.beacon.qq.com, vv.video.qq.com, qt.qq.com, 3gimg.qq.com, splashqqlive.gtimg.com, qzonestyle.gtimg.cn, discuz.gtimg.cn, bla.gtimg.com, mmgr.gtimg.com, bk.bingo.qq.com, static.gameplus.qq.com, 4gimg.map.qq.com, otheve.beacon.qq.com, r.inews.qq.com, news.ssp.qq.com, ccmsupport-sz.tenpay.com, sports3.gtimg.com, images.client.vip.xunlei.com, api-shoulei-ssl.xunlei.com, chl.tf.cn, wechat.tf.cn, cgbank.oss-cn-shenzhen.aliyuncs.com, tfsmy.chengdu.gov.cn, tft-app.cdtft.cn, ams-cdn.cdtft.cn, www.tsytv.com.cn, j5.dfcfw.com, appactive.1234567.com.cn, t1.market.xiaomi.com, api.cloud.189.cn, api.ncarzone.com, ossgw.alicdn.com, zconfig.alibabausercontent.com, *.ly.com, *.17usoft.com, *.17u.cn, mobilehotelapi.elong.com, quic-tcmapi.elong.com, truthsocial.com, *.i18n-pglstatp.com, mkt-gateway.tuhu.cn, cl-gateway.tuhu.cn, gateway.tuhu.cn, m.pvp.xoyo.com, client.tujia.com, m.tuniu.com, adm.10jqka.com.cn, iphone.ac.qq.com, stat.10jqka.com.cn, top-widgets-api.xiaozujian.com, api-marketing.zhinengxiyifang.cn, adsoss.zhinengxiyifang.cn, ads.zhinengxiyifang.cn, pubads.g.doubleclick.net, pagead2.googleadservices.com, app02.vgtime.com, img0*.benlailife.com, qiye.gaoding.com, *.music.126.net, img1.126.net, www.icourse163.org, nex.163.com, g1.163.com, client.mail.163.com, c.m.163.com, interface*.music.163.com, interface.music.163.com, interface?.music.163.com, ipv4.music.163.com, god.gameyw.netease.com, ok.166.net, kaola-haitao.oss.kaolacdn.com, sp.kaola.com, gw.kaola.com, analytics.163.com, easyreadfs.nosdn.127.net, p.du.163.com, m.you.163.com, yanxuan.nosdn.127.net, dict.youdao.com, api-overmind.youdao.com, cdke.youdao.com, dictvip-business.youdao.com, dsp-impr2.youdao.com, impservice.dictapp.youdao.com, oral.youdao.com, oimage*.ydstatic.com, api.wmpvp.com, snailsleep.net, b.appsimg.com, mapi.appvipshop.com, ios.wps.cn, wanciwangdata.oss-cn-beijing.aliyuncs.com, recite.perfectlingo.com, misc-api-prd-mx.wandafilm.com, osg-static.sgcc.com.cn, osg-service.sgcc.com.cn, mp.weixin.qq.com, weixin110.qq.com, security.wechat.com, api.wfdata.club, overseas.weico.cc, thor.weidian.com, cds.wifi188.com, vue3-api.zhixiny.cn, api.51credit.com, img.wukongtv.com, api-release.wuta-cam.com, res-release.wuta-cam.com, *.pipiapps.com, *.fuliapps.com, *.xiangjiaoapps.com, *.xiangxiangapps.com, m.ctrip.com, ma-adx.ctrip.com, wcprd.hilton.com.cn, images.cib.com.cn, apiwz.midukanshu.com, upload-bbs.mihoyo.com, cstore-en-public-tx.seewo.com, edit.sinaapp.com, app.chinahxzq.com.cn, client-api-v2.oray.com, lchttpapi.xczim.com, pzoap.moedot.net, vapp.tmuyun.com, res1.hubcloud.com.cn, api.xiachufang.com, mobileapi.xiamenair.com, acs.m.goofish.com, g-acs.m.goofish.com, info.mina.xiaoaisound.com, marketing-aibox.v.mitvos.com, api.xbxxhz.com, shcss.suning.com, web2.realtech-inc.com, sdk.1rtb.net, gw.xiaocantech.com, smarket.dian.so, file.dian.so, xhtz.oss-cn-guangzhou.aliyuncs.com, mpos-pic.helipay.com, mgesq.api.mgtv.com, *.hitv.com, app-api.niu.com, api.petkit.cn, myusmile.online, wemallh5.usmile.com, www.myusmile.online, api.psy-1.com, lcen.xiaote.net, ad.xiaotucc.com, mapi.xiaotucc.com, portal-portm.meituan.com, mall.meituan.com, xxyx-client-api.xiaoxiaoyouxuan.com, statistic.live.126.net, www.xiaoxiongmeishu.com, spamblocker-api.zeekstudio.com, api.xiaoyi.com, api.xiaoyuzhoufm.com, edith.xiaohongshu.com, www.xiaohongshu.com, ci.xiaohongshu.com, rec.xiaohongshu.com, edith.rnote.com, www.rnote.com, ci.rnote.com, so.rnote.com, rec.rnote.com, api.jr.mi.com, api.m.mi.com, api-miprint.hannto.com, api.indeedpower.com, api-mifit*.huami.com, shopapi.io.mi.com, gslbali.ximalaya.com, search.ximalaya.com, searchwsa.ximalaya.com, mobile.ximalaya.com, mobilehera.ximalaya.com, mobwsa.ximalaya.com, m.ximalaya.com, mwsa.ximalaya.com, app.xinpianchang.com, bgw.xinyue.qq.com, operationapi.fosunhanig.com, api*.sparke.cn, static.xyzq.cn, file.cibfintech.com, static.api.m.panda.tv, api.xueqiu.com, open.xueqiu.com, stock.xueqiu.com, 39.103.79.14, 39.106.97.84, 47.95.49.75, 101.201.62.20, 101.201.62.26, 101.201.175.228, 124.250.48.3, 182.92.145.50, 182.92.251.113, portal-xunyou.qingcdn.com, imeclient.openspeech.cn, e-static.aia.com.cn, api2.yaduo.com, www.cntv.cn, cdn.cmgadx.com, mobile-api2011.elong.com, webboot.zhangyue.com, saad.ms.zhangyue.net, app.yinxiang.com, i.ys7.com, oneapp-api.faw-vw.com, www.vgtime.com, *.gamersky.com, service.busi.inke.cn, static.psbc.com, mcc.psbc.com, static.mobile-bank.psbc.com, d.psbc.com, wallet.95516.com, tysdk.95516.com, ads.95516.com, pipi.4kya.com, m.yap.yahoo.com, patient-api.suh.cn, userpms-api.suh.cn, venus.yhd.com, a.sinopecsales.com, ocrifs.ejoy.sinopec.com, api.yikaobang.com.cn, api.17kjs.com, compus.xiaofubao.com, mapi-app.bestpay.com.cn, api.ycapp.yiche.com, cheyouapi.ycapp.yiche.com, ad.ysepay.com, ads.ysepay.com, api.winbull8.com, hz.yxzq.com, api5.youonbike.com, api.yonghuivip.com, new-app-api.ylyk.com, gongdu.youshu.cc, img.dailmo.com, img.allahall.com, app.zhoudamozi.com, rr*.googlevideo.com, youtubei.googleapis.com, api.ulife.group, acs.youku.com, push.m.youku.com, un-acs.youku.com, *.yuxueyuan.cn, xyst.yuanfudao.com, nnapp.cloudbae.cn, gw3.ykccn.com, restapi.iyunmai.com, m.airchina.com.cn, mlife.jf365.boc.cn, openapi.boc.cn, amemv.com, musical.com, snssdk.com, tiktokv.com, xyz.cnki.net, app.10099.com.cn, wap.bank.ecitic.com, imcs.citicbank.com, ecssmobile.e-chinalife.com, webappcfg.paas.cmbchina.com, mbmodule-openapi.paas.cmbchina.com, marketing.cmschina.com, client.app.coc.10086.cn, app.10086.cn, mcmm.caiyun.feixin.10086.cn, mrp.mcloud.139.com, ad.mcloud.139.com, middle.yun.139.com, cloud.189.cn, zt-app.go189.cn, m.client.10010.com, m1.ad.10010.com, res.mall.10010.cn, e.weather.com.cn, zgrb.epicc.com.cn, apicloud.zol.com.cn, c.zhangle.com, live.inst-service.htsc.com, geetest.htsc.com, 119.29.29.98, djcapp.game.qq.com, quanguo.mygolbs.com, wx.mygolbs.com, ossweb-img.qq.com, mlol.qt.qq.com, mbasecc.bas.cmbchina.com, mbasecc.bcs.cmbchina.com, intellicc.bas.cmbchina.com, intellicc.bcs.cmbchina.com, beehiveapi.58.com, portal.zjzwfw.gov.cn, app-izz.zhengzhou.gov.cn, apio.zhengqi100.com, zua.zhidiantianxia.cn, preprod.cdzghome.com, api.zhihu.com, www.zhihu.com, appcloud2.zhihu.com, m-cloud.zhihu.com, zhuanlan.zhihu.com, link.zhihu.com, direct.z-bank.com, hdgateway.zto.com, minipro.95504.net, sichuan.95504.net, app.badmintoncn.com, fastbuyer.zbj.com, z.onewo.com, app.zhuanzhuan.com, zjdr666.com, ztoread.ziroom.com, api.izuiyou.com, syh.zybang.com, www.zybang.com, ih2.ireader.com, book.img.ireader.com
+hostname = %APPEND% gab.122.gov.cn, ad.12306.cn, api.21jingji.com, tianqi.2345.com, ad.life.360.cn, gateway.36kr.com, evs.500.com, api.u51.com, vip7.fzwdyy.cn, *.qyfxgd.cn, *.weilai555.com, *.ecoliving168.com, *.58cdn.com.cn, app.58.com, aes.acfun.cn, api-new.app.acfun.cn, gw.aihuishou.com, api.bjxkhc.com, b2baifanfan.baidu.com, manager.aiqiangua.com, list-app-m.i4.cn, mapi.txcmapp.com, icc.one, acs.m.taobao.com, heic.alicdn.com, guide-acs.m.taobao.com, poplayer.template.alibaba.com, api.alipan.com, member.alipan.com, api-cslp-emt.amazon.cn, www.ahzs10000.com, interface.aomiapp.com, sso.ifanr.com, www.onstar.com.cn, api.shanghaionstar.com, -i.vip.iqiyi.com, *.iqiyi.com, cache.bydauto.com.cn, aimg.babytreeimg.com, plough.babytree.com, mapiweb.babytree.com, go.babytree.com, www.baidu.com, fcvbjbcebos.baidu.com, cover.baidu.com, baichuan.baidu.com, api*.tuisong.baidu.com, afd.baidu.com, mobads.baidu.com, issuecdn.baidupcs.com, update.pan.baidu.com, sa*.tuisong.baidu.com, m.baidu.com, sofire.baidu.com, r6.mo.baidu.com, res.mi.baidu.com, mime.baidu.com, mbd.baidu.com, dss0.bdstatic.com, tb1.bdstatic.com, tb2.bdstatic.com, ss0.bdstatic.com, gss0.bdstatic.com, newclient.map.baidu.com, pan.baidu.com, ndstatic.cdn.bcebos.com, staticsns.cdn.bcebos.com, fc-video.cdn.bcebos.com, rp.hpplay.cn, tiebac.baidu.com, appwk.baidu.com, mres.aibank.com, www.banyuetanapp.com, cdnmobibank.bankofbeijing.com.cn, apps.api.ke.com, gateway.shouqiev.com, img0*.benlailife.com, channel.beitaichufang.com, iapi.bishijie.com, pan-api.bitqiu.com, manga.bilibili.com, i*.hdslb.com, www.binance.info, www.yingwangtech.net, www.binance.com, social.blued.cn, bd-api.kuwo.cn, h5app.kuwo.cn, bodianimgcdn.kuwo.cn, api.boohee.com, bohe.sfo-tx-shanghai-01.saas.sensorsdata.cn, lego.boohee.com, status.boohee.com, api.sfacg.com, res.pizzahut.com.cn, app-gw.csdn.net, gw.csdn.net, api.caijingmobile.com, api3.cls.cn, cn-acs.m.cainiao.com, amdc.m.taobao.com, wrapper.cyapi.cn, api.caiyunapp.com, starplucker.cyapi.cn, gg.caixin.com, ptmpcap.caocaokeji.cn, cap.caocaokeji.cn, fintechappdr.cgws.com, 182.92.244.70, ad.myfriday.cn, ios-api.lucklyworld.com, learn.chaoxing.com, pic1.chelaile.net.cn, api.chelaile.net.cn, atrace.chelaile.net.cn, web.chelaile.net.cn, cdn.*.chelaileapp.cn, gw.chuangkit.com, app.hbooker.com, clubmed.bd.clubmedmnp.com, beta-api.crunchyroll.com, js-ad.ayximgs.com, ap.dongqiudi.com, app.ceair.com, se-api.djiits.com, dudian-oss.oss-cn-shenzhen.aliyuncs.com, imagepc.ctaiot.com, delivery-api.imdada.cn, sdk.alibaba.com.ailbaba.me, adservice.sigmob.cn, ssp.dzh.com.cn, e.dangdang.com, api.dangdang.com, mapi.dangdang.com, appdmkj.5idream.net, app.dewu.com, cdn.poizon.com, capis*.didapinche.com, adx-cn.anythinktech.com, www.didapinche.com, pt-starimg.didistatic.com, omgup*.xiaojukeji.com, res.xiaojukeji.com, common.diditaxi.com.cn, hd.xiaojukeji.com, freight.xiaojukeji.com, daijia.kuaidadi.com, ct.xiaojukeji.com, conf.diditaxi.com.cn, as.xiaojukeji.com, img.ddrk.me, ddrk.me, app.95598pay.com, 103.37.155.60, *.dianping.com, img.meituan.net, p.meituan.com, rms.meituan.com, www.dpfile.com, awp-assets.meituan.net, s3plus.meituan.net, p*.meituan.net, ddplus.meituan.net, api.gaoqingdianshi.com, cdn.dianshihome.com, app-v1.ecoliving168.com, img.admobile.top, webcdn.m.qq.com, *.pglstatp-toutiao.com, api.htp.ad-scope.com.cn, appgw.ddpai.com, init.sms.mob.com, apphw.ddpai.com, maicai.api.ddxq.mobi, gw.api.ddxq.mobi, user.api.ddxq.mobi, gw.alicdn.com, img.alicdn.com, dxy.com, dq.dxy.cn, emdcadvertise.eastmoney.com, api.gamer.com.tw, ump.sz.creditcard.ecitic.com, m.creditcard.ecitic.com, api.douban.com, daoyu.sdo.com, rtbapi.douyucdn.cn, staticlive.douyucdn.cn, capi.douyucdn.cn, douyucdn.cn, ec.ems.com.cn, ump.ems.com.cn, elemecdn.com, fuss10.elemecdn.com, cube.elemecdn.com, www1.elecfans.com, nr-op.elemecdn.com, cdn-evone-ceph.echargenet.com, pic.edaijia.cn, static.95508.com, gateway-api.dushu365.com, l*.51fanli.net, *.pangolin-sdk-toutiao.com, *.pangolin-sdk-toutiao.*, *.pstatp.com, *.pstatp.com.*, *.pglstatp-toutiao.com.*, gurd.snssdk.com, gurd.snssdk.com.*, i-lq.snssdk.com, i-lq.snssdk.com.*, *default.ixigua.com, api.flydigi.com, app.flymodem.com.cn, tiku.fenbi.com, fm.fenqile.com, external.fcbox.com, dsp.fcbox.com, consumer.fcbox.com, rtm.fcbox.com, dsa-mfp.fengshows.cn, api.fengshows.com, mobile.flightradar24.com, ecloud.tppension.cntaiping.com, apis.folidaymall.com, api*.futunn.com, app.variflight.com, m*.amap.com, optimus-ads.amap.com, amap-aos-info-nogw.amap.com, mobile.cebbank.com, yghsh.cebbank.com, mps.95508.com, gha.ghac.cn, gsp.gacmotor.com, zone.guiderank-app.com, qiye.gaoding.com, cdn.133.cn, jt.rsscc.com, jp.rsscc.com, prom.mobile.gome.com.cn, api.gongkaoleida.com, yun.tuitiger.com, mi.gdt.qq.com, open.e.kuaishou.com, pagead2.googlesyndication.com, kano.guahao.cn, app.wy.guahao.com, awg.enmonster.com, aag.enmonster.com, guanyu.longfor.com, mbank.grcbank.com, dl.app.gtja.com, dl*.app.gtja.com, v.icbc.com.cn, pv.elife.icbc.com.cn, elife.icbc.com.cn, fuwu.nhsa.gov.cn, gugongmini.dpm.org.cn, m.prod.app.hsbcfts.com.cn, emisdatacenteraws.hafoo.com, hmbaby.simshine.cn, *.townmalls.cn, www.haixue.com, service.haiersmarthomes.com, gfp.veta.naver.com, api.hanju.koudaibaobao.com, home.umetrip.com, discardrp.umetrip.com, startup.umetrip.com, oss.umetrip.com, m.ibuscloud.com, ads.iconntech.com, smkmp.96225.com, api.haohaozhu.cn, notch.qdaily.com, app3.qdaily.com, open.fitdays.cn, hfapp-service.qweather.net, promote-trx.helipay.com, acs-m.freshippo.com, api.hengdianfilm.com, fbchina.flipchina.cn, api.touker.com, static.creditcard.hxb.com.cn, cmsapi.wifi8.com, cmsfile.wifi8.com, interface.hstong.com, res.hongyibo.com.cn, api4.bybutter.com, appapi.huazhu.com, hweb-hotel.huazhu.com, hweb-manager.huazhu.com, mcsp.cloudpnr.com, saas-ad.cloudpnr.com, api.huomao.com, games.mobileapi.hupu.com, du.hupucdn.com, i*.hoopchina.com.cn, goblin.hupu.com, api-ad-product.huxiu.com, cdn.wup.huya.com, business.msstatic.com, cdnfile1.msstatic.com, live-ads.huya.com, api-one-wscn.awtmt.com, api.wallstreetcn.com, napi.ithome.com, www.i3zh.com, mbank5.jsbchina.cn, cdn.jlbank.com.cn, yunbusiness.ccb.com, g.alicdn.com, waimai-guide.ele.me, api.m.jd.com, dns.jd.com, router-app-api.jdcloud.com, m.360buyimg.com, bdsp-x.jd.com, dsp-x.jd.com, ms.jr.jd.com, appconf.mail.163.com, support.you.163.com, jdread-api.jd.com, www.gcores.com, explorer.tratao.com, *.kakamobi.cn, smart.789.image.mucang.cn, richmanrules.ksedt.com, api.jxedt.com, richmanapi.jxedt.com, img.gdoil.cn, api.tipsoon.com, s.jiediankeji.com, img.jiemian.com, booking.bestwehotel.com, api.sogaha.cn, p*.pstatp.com, jad-api.jin10.com, jiucaigongshe.oss-cn-beijing.aliyuncs.com, dict-mobile.iciba.com, mobile-pic.cache.iciba.com, service.iciba.com, *.kingsoft-office-service.com, api-access.pangolin-sdk-toutiao.com, api.coolapk.com, res.kfc.com.cn, bp-api.bestv.com.cn, bp-api.bestv.cn, api.vistopia.com.cn, open3.vistastory.com, api.gotokeep.com, kad.gotokeep.com, static1.keepcdn.com, pocketuni.net, cdn.kuaidi100.com, p.kuaidi100.com, api.kkmh.com, az4-api.ksapisrv.com, az4-api-idc.ksapisrv.com, az2-api.ksapisrv.com, az2-api-idc.ksapisrv.com, apissl.gifshow.com, apissl.ksapisrv.com, az2-api-js.gifshow.com, az2-live.ksapisrv.com, audiobookpay.kuwo.cn, mgxhtj.kuwo.cn, nmobi.kuwo.cn, searchrecterm.kuwo.cn, musicpay.kuwo.cn, vip1.kuwo.cn, www.oschina.net, open-cms-api.uc.cn, open-cms-api.quark.cn, cdn-oss.00bang.cn, api.00bang.cn, mobile.laichon.com, shop.laichon.com, mobile-api.imlaidian.com, api.laifeng.com, gmp.lakala.com, wallet.lakala.com, tk.lanjiyin.com.cn, tagit.hyhuo.com, 118.178.214.118, dapis.mting.info, display.wting.info, ios.lantouzi.com, tbgapplet.carlsberg.asia, dl-cu-hz.lechange.cn, lens.leoao.com, api.club.lenovo.cn, abcapi.lenovoimage.com, helper.2bulu.com, api-ac.liepin.com, api-wanda.liepin.com, a.line.me, ad.line-scdn.net, w.line.me, gw.line.naver.jp, lan.line.me, buy.line.me, crs-event.line.me, obs.line-scdn.net, d.line-scdn.net, scdn.line-apps.com, sch.line.me, static.line-scdn.net, nelo2-col.linecorp.com, uts-front.line-apps.com, cix.line-apps.com, legy.line-apps.com, ec-bot-obs.line-scdn.net, app.aa-ab.com, ad.lofter.com, images.pinduoduo.com, lofter.lf127.net, order-app-api.lbdj.com, plt.yorentown.com, lawsonapi.yorentown.com, www.iyingdi.cn, www.1314zhilv.com, api.internetofcity.cn, www.cmbc.com.cn, rs.creditcard.cmbc.com.cn, dispatcher.camera360.com, mada-travel.17u.cn, ebk.17u.cn, app.api.versa-ai.com, static01.versa-ai.com, qimg.cdnmama.com, mapi.mafengwo.cn, creditcardapp.bankcomm.cn, creditcardapp.bankcomm.com, creditcard.bankcomm.cn, creditcard.bankcomm.com, sfo.mddcloud.com.cn, mob.mddcloud.com.cn, toblog.ctobsnssdk.com, t-dsp.pinduoduo.com, mobads-pre-config.cdn.bcebos.com, sdk1xyajs.data.kuiniuca.com, conf-darwin.xycdn.com, *.ubixioe.com, open.taou.com, h3.open.taou.com, mangaapi.manhuaren.com, *mangaapi.manhuaren.*, *.mgtv.com, app.missevan.com, p0.pipi.cn, api.mcd.cn, api.bevol.com, j-image.missfresh.cn, capi.mwee.cn, mea.meitudata.com, adui.tg.meitu.com, flowplus.meituan.net, cdb.meituan.com, peisongapi.meituan.com, x.seeyouyima.com, axxd.xmseeyouyima.com, apiwz.midukanshu.com, upload-bbs.mihoyo.com, b-api.ins.miaopai.com, ggc.miguvideo.com, public-deliver9.miguvideo.com, display*-sc.miguvideo.com, recommend-dy.miguvideo.com, app-sc.miguvideo.com, common-sc.miguvideo.com, ggx*.miguvideo.com, ggic*.miguvideo.com, home.mi.com, api.mgzf.com, midc.cdn-static.abchina.com.cn, enjoy.cdn-static.abchina.com, 3g.csair.com, blog.nilbt.com, www.nfmovies.com, api.nj.nbtv.cn, gateway.benewtech.cn, ntt-app.benewtech.cn, oxadmin.cp.com.cn, v3.wufazhuce.com, app.api.d3yuiw4.com, api.21ec74.com, slapi.oray.net, supportda.ofo.com, ma.ofo.com, activity2.api.ofo.com, 103.91.210.141, adapi.izuiyou.com, *.pipix.com, pss.txffp.com, appapi.caiyicloud.com, api.pinduoduo.com, api.yangkeduo.com, mobile.yangkeduo.com, iobs.pingan.com.cn, hcz-member.pingan.com.cn, cdn.sdb.com.cn, pacdn.m.stock.pingan.com, mobile.1qianbao.com, image.spdbccc.com.cn, j1.pupuapi.com, image.pushplus.plus, www.pushplus.plus, lban.spdb.com.cn, wap.spdb.com.cn, adpai.thepaper.cn, access.mypikpak.com, img01.51jobcdn.com, appapi.51job*.com, cupid.51job*.com, adproxy.autohome.com.cn, app2.autoimg.cn, fmapp.chinafamilymart.com.cn, facade-api.black-unique.com, us.l.qq.com, y.gtimg.cn, m.qianbao.qq.com, qidian.qpic.cn, mage.if.qidian.com, magev6.if.qidian.com, webapi.qmai.cn, miniapp.qmai.cn, open.e.kuaishou.cn, api-access.pangolin-sdk-toutiao-b.com, api-access.pangolin-sdk-toutiao1.com, api-cfg.wtzw.com, p1-lm.adukwai.com, lf-cdn-tos.bytescm.com, webcast-open.douyin.com, ether-pack.pangolin-sdk-toutiao.com, api-access.pangolin-sdk-toutiao?.com, sf*-fe-tos.pglstatp-toutiao.com, api.qbb6.com, open.qyer.com, media.qyer.com, a.qiumibao.com, iqushangwang.8quan.com, qde.qunar.com, homefront.qunar.com, client.qunar.com, capi.lkcoffee.com, ecapi.lkcoffee.com, m.lkcoffee.com, img0*.luckincoffeecdn.com, oneapph5.dongfeng-nissan.com.cn, app.peopleapp.com, stat.peopleapp.com, adstatic.peopleapp.com, dyncdn.me, gql.reddit.com, gql-fed.reddit.com, api.rr.tv, cms.daydaycook.com.cn, api.daydaycook.com.cn, app.meruki.cn, app.homeinns.com, api.mos.csvw.com, mapi.sfbest.com, ccsp-egmas.sf-express.com, ucmp.sf-express.com, mcs-mimp-web.sf-express.com, homepage-api.smzdm.com, haojia-api.smzdm.com, app-api.smzdm.com, user-api.smzdm.com, article-api.smzdm.com, qianbao.smzdm.com, s-api.smzdm.com, haojia.m.smzdm.com, api-sams.walmartmobile.cn, apis.lifeweek.com.cn, api.huachenjie.com, ad.shunchangzhixing.com, zlsdk.1rtb.net, api.gameplus.qq.com, ios.sspai.com, editor.sm.cn, ecard.shenzhentong.com, img01.10101111cdn.com, www.ymm56.com, sh-gateway.shihuo.cn, static.shihuocdn.cn, gw-passenger.01zhuanche.com, img.yun.01zhuanche, ut2.shuqistat.com, dsp.toutiao.com, sf3-be-pack.pglstatp-toutiao.com, sq.sljkj.com, ocean.shuqireader.com, img-tailor.11222.cn, message.shuqireader.com, feedback.uc.cn, *.shuqireader.com, 101.91.69.26, service.4gtv.tv, mapi.sichuanair.com, business-cdn.shouji.sogou.com, ios.sogou.com, android.sogou.com, h5api.sginput.qq.com, *.souhu.com, wxs-weixin.sd.zhumanggroup.com, 47.110.187.87, ssp.soulapp.cn, chat-live.soulapp.cn, api-account.soulapp.cn, api-global.soulapp.me, api-a.soulapp.cn, api-pay.soulapp.cn, gateway-mobile-gray.soulapp.cn, api-chat.soulapp.cn, post.soulapp.cn, api-user.soulapp.cn, spclient.wg.spotify.com, *spclient.spotify.com, api.shenyin.name, api.sodalife.xyz, api.bwton.com, szdmobile.suzhou.gov.cn, mpcs.suning.com, image.suning.com, luckman.suning.com, mrobot.pconline.com.cn, mrobot.pcauto.com.cn, agent-count.pconline.com.cn, ga-album-cdnqn.52tt.com, www.tailgdd.com, alt-r.my.com, imgx.jampp.com, bid.adview.cn, api.taptapdada.com, btrace.qq.com, api2.helper.qq.com, *.beacon.qq.com, lives.l.qq.com, imgcache.qq.com, mtteve.beacon.qq.com, vv.video.qq.com, qt.qq.com, 3gimg.qq.com, splashqqlive.gtimg.com, qzonestyle.gtimg.cn, discuz.gtimg.cn, bla.gtimg.com, mmgr.gtimg.com, bk.bingo.qq.com, static.gameplus.qq.com, 4gimg.map.qq.com, otheve.beacon.qq.com, r.inews.qq.com, news.ssp.qq.com, ccmsupport-sz.tenpay.com, sports3.gtimg.com, chl.tf.cn, wechat.tf.cn, cgbank.oss-cn-shenzhen.aliyuncs.com, tfsmy.chengdu.gov.cn, tft-app.cdtft.cn, ams-cdn.cdtft.cn, www.tsytv.com.cn, j5.dfcfw.com, appactive.1234567.com.cn, t1.market.xiaomi.com, api.cloud.189.cn, api.ncarzone.com, ossgw.alicdn.com, zconfig.alibabausercontent.com, *.ly.com, *.17usoft.com, *.17u.cn, mobilehotelapi.elong.com, quic-tcmapi.elong.com, truthsocial.com, *.i18n-pglstatp.com, mkt-gateway.tuhu.cn, cl-gateway.tuhu.cn, gateway.tuhu.cn, m.pvp.xoyo.com, client.tujia.com, m.tuniu.com, adm.10jqka.com.cn, iphone.ac.qq.com, stat.10jqka.com.cn, top-widgets-api.xiaozujian.com, api-marketing.zhinengxiyifang.cn, adsoss.zhinengxiyifang.cn, ads.zhinengxiyifang.cn, pubads.g.doubleclick.net, pagead2.googleadservices.com, app02.vgtime.com, *.music.126.net, img1.126.net, www.icourse163.org, nex.163.com, g1.163.com, client.mail.163.com, c.m.163.com, interface*.music.163.com, interface.music.163.com, interface?.music.163.com, ipv4.music.163.com, god.gameyw.netease.com, ok.166.net, kaola-haitao.oss.kaolacdn.com, sp.kaola.com, gw.kaola.com, analytics.163.com, easyreadfs.nosdn.127.net, p.du.163.com, m.you.163.com, yanxuan.nosdn.127.net, dict.youdao.com, api-overmind.youdao.com, cdke.youdao.com, dictvip-business.youdao.com, dsp-impr2.youdao.com, impservice.dictapp.youdao.com, oral.youdao.com, oimage*.ydstatic.com, api.wmpvp.com, snailsleep.net, b.appsimg.com, mapi.appvipshop.com, ios.wps.cn, wanciwangdata.oss-cn-beijing.aliyuncs.com, recite.perfectlingo.com, misc-api-prd-mx.wandafilm.com, osg-static.sgcc.com.cn, osg-service.sgcc.com.cn, mp.weixin.qq.com, weixin110.qq.com, security.wechat.com, *.weibo.cn, *.weibo.com, weibo.com, api.wfdata.club, overseas.weico.cc, thor.weidian.com, cds.wifi188.com, vue3-api.zhixiny.cn, api.51credit.com, img.wukongtv.com, api-release.wuta-cam.com, res-release.wuta-cam.com, *.pipiapps.com, *.fuliapps.com, *.xiangjiaoapps.com, *.xiangxiangapps.com, m.ctrip.com, ma-adx.ctrip.com, wcprd.hilton.com.cn, images.cib.com.cn, cstore-en-public-tx.seewo.com, edit.sinaapp.com, app.chinahxzq.com.cn, client-api-v2.oray.com, images.client.vip.xunlei.com, api-shoulei-ssl.xunlei.com, x.com, lchttpapi.xczim.com, pzoap.moedot.net, vapp.tmuyun.com, res1.hubcloud.com.cn, api.xiachufang.com, mobileapi.xiamenair.com, acs.m.goofish.com, g-acs.m.goofish.com, info.mina.xiaoaisound.com, marketing-aibox.v.mitvos.com, api.xbxxhz.com, shcss.suning.com, web2.realtech-inc.com, sdk.1rtb.net, gw.xiaocantech.com, smarket.dian.so, file.dian.so, xhtz.oss-cn-guangzhou.aliyuncs.com, mpos-pic.helipay.com, mgesq.api.mgtv.com, *.hitv.com, app-api.niu.com, api.petkit.cn, myusmile.online, wemallh5.usmile.com, www.myusmile.online, api.psy-1.com, lcen.xiaote.net, ad.xiaotucc.com, mapi.xiaotucc.com, portal-portm.meituan.com, mall.meituan.com, xxyx-client-api.xiaoxiaoyouxuan.com, statistic.live.126.net, www.xiaoxiongmeishu.com, spamblocker-api.zeekstudio.com, api.xiaoyi.com, api.xiaoyuzhoufm.com, edith.xiaohongshu.com, www.xiaohongshu.com, ci.xiaohongshu.com, rec.xiaohongshu.com, edith.rnote.com, www.rnote.com, ci.rnote.com, so.rnote.com, rec.rnote.com, api.jr.mi.com, api.m.mi.com, api-miprint.hannto.com, api.indeedpower.com, api-mifit*.huami.com, shopapi.io.mi.com, gslbali.ximalaya.com, search.ximalaya.com, searchwsa.ximalaya.com, mobile.ximalaya.com, mobilehera.ximalaya.com, mobwsa.ximalaya.com, m.ximalaya.com, mwsa.ximalaya.com, app.xinpianchang.com, bgw.xinyue.qq.com, operationapi.fosunhanig.com, api*.sparke.cn, static.xyzq.cn, file.cibfintech.com, static.api.m.panda.tv, api.xueqiu.com, open.xueqiu.com, stock.xueqiu.com, 39.103.79.14, 39.106.97.84, 47.95.49.75, 101.201.62.20, 101.201.62.26, 101.201.175.228, 124.250.48.3, 182.92.145.50, 182.92.251.113, portal-xunyou.qingcdn.com, imeclient.openspeech.cn, e-static.aia.com.cn, api2.yaduo.com, www.cntv.cn, cdn.cmgadx.com, mobile-api2011.elong.com, webboot.zhangyue.com, saad.ms.zhangyue.net, app.yinxiang.com, i.ys7.com, oneapp-api.faw-vw.com, www.vgtime.com, *.gamersky.com, service.busi.inke.cn, static.psbc.com, mcc.psbc.com, static.mobile-bank.psbc.com, d.psbc.com, wallet.95516.com, tysdk.95516.com, ads.95516.com, pipi.4kya.com, m.yap.yahoo.com, patient-api.suh.cn, userpms-api.suh.cn, venus.yhd.com, a.sinopecsales.com, ocrifs.ejoy.sinopec.com, api.yikaobang.com.cn, api.17kjs.com, compus.xiaofubao.com, mapi-app.bestpay.com.cn, api.ycapp.yiche.com, cheyouapi.ycapp.yiche.com, ad.ysepay.com, ads.ysepay.com, api.winbull8.com, hz.yxzq.com, api5.youonbike.com, api.yonghuivip.com, new-app-api.ylyk.com, gongdu.youshu.cc, img.dailmo.com, img.allahall.com, app.zhoudamozi.com, rr*.googlevideo.com, youtubei.googleapis.com, api.ulife.group, acs.youku.com, push.m.youku.com, un-acs.youku.com, *.yuxueyuan.cn, xyst.yuanfudao.com, nnapp.cloudbae.cn, gw3.ykccn.com, restapi.iyunmai.com, m.airchina.com.cn, mlife.jf365.boc.cn, openapi.boc.cn, amemv.com, musical.com, snssdk.com, tiktokv.com, xyz.cnki.net, app.10099.com.cn, wap.bank.ecitic.com, imcs.citicbank.com, ecssmobile.e-chinalife.com, webappcfg.paas.cmbchina.com, mbmodule-openapi.paas.cmbchina.com, marketing.cmschina.com, client.app.coc.10086.cn, app.10086.cn, mcmm.caiyun.feixin.10086.cn, mrp.mcloud.139.com, ad.mcloud.139.com, middle.yun.139.com, cloud.189.cn, zt-app.go189.cn, m.client.10010.com, m1.ad.10010.com, res.mall.10010.cn, e.weather.com.cn, zgrb.epicc.com.cn, apicloud.zol.com.cn, c.zhangle.com, live.inst-service.htsc.com, geetest.htsc.com, 119.29.29.98, djcapp.game.qq.com, quanguo.mygolbs.com, wx.mygolbs.com, cdn-xyk-app.bankofbeijing.com.cn, ossweb-img.qq.com, mlol.qt.qq.com, mbasecc.bas.cmbchina.com, mbasecc.bcs.cmbchina.com, intellicc.bas.cmbchina.com, intellicc.bcs.cmbchina.com, beehiveapi.58.com, portal.zjzwfw.gov.cn, app-izz.zhengzhou.gov.cn, apio.zhengqi100.com, zua.zhidiantianxia.cn, preprod.cdzghome.com, api.zhihu.com, www.zhihu.com, appcloud2.zhihu.com, m-cloud.zhihu.com, zhuanlan.zhihu.com, link.zhihu.com, direct.z-bank.com, hdgateway.zto.com, minipro.95504.net, sichuan.95504.net, app.badmintoncn.com, fastbuyer.zbj.com, z.onewo.com, app.zhuanzhuan.com, zjdr666.com, ztoread.ziroom.com, api.izuiyou.com, syh.zybang.com, www.zybang.com, ih2.ireader.com, book.img.ireader.com
 
