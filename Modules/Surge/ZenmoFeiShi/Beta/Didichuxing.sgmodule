@@ -3,7 +3,7 @@
 #!author=怎么肥事
 #!category=Jacob
 
-#!update=2026-6-13
+#!update=2026-12-17
 
 [Rule]
 DOMAIN,gwp.xiaojukeji.com,REJECT
@@ -24,6 +24,10 @@ IP-CIDR,116.85.1.22/32,REJECT,no-resolve
 IP-CIDR,116.85.3.25/32,REJECT,no-resolve
 
 [Body Rewrite]
+http-response-jq ^https:\/\/res\.xiaojukeji\.com\/resapi\/activity\/mget 'if (type) == "object" then (if (.data | type) == "object" then .data = {} else . end) else . end'
+http-response-jq ^https:\/\/conf\.diditaxi\.com\.cn\/homepage\/v\d\/other\/fast 'if (type) == "object" then (if (.data | type) == "object" then (if (.data.order_cards | type) == "object" then .data.order_cards |= del(.marketing_card, .super_banner_card, .car_owner_widget_card, .widget_card) else . end) | (if (.data.disorder_cards | type) == "object" then .data.disorder_cards |= del(.communicate_card, .not_login_bottom_bar, .riding_code_card) else . end) | (if (.data.disorder_cards.car_icon.data | type) == "object" then .data.disorder_cards.car_icon.data |= del(.icon_info_new_agreement) else . end) else . end) else . end'
+http-response-jq ^https:\/\/conf\.diditaxi\.com\.cn\/homepage\/v\d\/other\/slow 'if (type) == "object" then (if (.data | type) == "object" then (if (.data.order_cards | type) == "object" then .data.order_cards |= del(.new_loss_banner_card) else . end) else . end) else . end'
+http-response-jq ^https:\/\/conf\.diditaxi\.com\.cn\/dynamic\/conf 'if (type) == "object" then (if (.data | type) == "object" then (.data |= del(.bottom_bar)) | (if (.data.dache_card_info | type) == "object" then .data.dache_card_info = {} else . end) else . end) else . end'
 http-response-jq ^https:\/\/common\.diditaxi\.com\.cn\/common\/v[5-9]\/usercenter\/layout '.data.layout.order |= map(select(. == "center_base_info_card" or . == "center_order_related_card" or . == "center_wallet_finance_card")) | (.data.instances.center_wallet_finance_card.data.view_info |= map(select(.title == "优惠卡券"))) | del(.data.instances.center_marketing_card, .data.instances.center_member_card, .data.instances.center_tool_card, .data.instances.center_widget_list)'
 http-response-jq ^https:\/\/common\.diditaxi\.com\.cn\/common\/v\d\/usercenter\/me '.data.cards |= (map(select(.title != "天天领福利" and .title != "金融服务" and .title != "更多服务" and .title != "企业服务" and .title != "安全中心")) | map(if .tag == "wallet" then (.items |= map(select(.title == "优惠券"))) | (if .card_type == 4 then .bottom_items |= map(select(.title == "省钱套餐" or .title == "出行里程")) else . end) else . end))'
 http-response-jq ^https:\/\/conf\.diditaxi\.com\.cn\/homepage\/v\d\/core '.data.order_cards.nav_list_card.data |= map(select(.nav_id == "dache_anycar" or .nav_id == "driverservice" or .nav_id == "bike" or .nav_id == "carmate" or .nav_id == "nav_more_v3")) | .data.disorder_cards.bottom_nav_list.data |= map(select(.id == "v6x_home" or .id == "home_page" or .id == "user_center")) | .data.disorder_cards.top_nav_list.data.top_nav_info |= map(select(.name != "旅行" and .name != "车主"))'
@@ -47,14 +51,6 @@ http-response-jq ^https:\/\/ddpay\.xiaojukeji\.com\/ddpay\/api\/manhattan-small-
 ^https:\/\/freight\.xiaojukeji\.com\/gateway data-type=text data="{}" status-code=200 header="Content-Type:application/json"
 
 ^https:\/\/daijia\.kuaidadi\.com:443\/gateway data-type=text data="{}" status-code=200 header="Content-Type:application/json"
-
-^https:\/\/res\.xiaojukeji\.com\/resapi\/activity\/mget data-type=text data="{}" status-code=200 header="Content-Type:application/json"
-
-^https:\/\/conf\.diditaxi\.com\.cn\/homepage\/v\d\/other\/fast data-type=text data="{}" status-code=200 header="Content-Type:application/json"
-
-^https:\/\/conf\.diditaxi\.com\.cn\/homepage\/v\d\/other\/slow data-type=text data="{}" status-code=200 header="Content-Type:application/json"
-
-^https:\/\/conf\.diditaxi\.com\.cn\/dynamic\/conf data-type=text data="{}" status-code=200 header="Content-Type:application/json"
 
 ^https:\/\/api\.udache\.com\/gulfstream\/watson\/v1\/bubble\/getBubble data-type=text data="{}" status-code=200 header="Content-Type:application/json"
 
