@@ -10,7 +10,7 @@ purifyComment=input,"1",tag=过滤置顶评论广告, desc=过滤置顶评论广
 bsb=input,"bilibili.airborne",tag=默认开启，配置为"#"时关闭, desc=默认开启，配置为"#"时关闭
 bsbHost=input,"bsb.prts.cc",tag=空降助手域名, desc=空降助手域名
 bsbPolicy=input,"DIRECT",tag=默认直连，建议配置为代理策略, desc=默认直连，建议配置为代理策略
-optimizeCdn=input,"bilibili.cdn",tag=默认开启，配置为"#"时关闭, desc=默认开启，配置为"#"时关闭\nupos-sz-mirrorcos.bilivideo.com (腾讯云)\nupos-sz-mirrorali.bilivideo.com (阿里云)\nupos-sz-mirrorcosov.bilivideo.com (腾讯云海外)\nupos-sz-mirroraliov.bilivideo.com (阿里云海外)\n\n屏蔽P2P: 默认开启，配置为"#"时关闭\n\n日志等级\n- 1: DEBUG\n- 2: INFO\n- 3: WARN\n- 4: ERROR\n- 5: OFF
+optimizeCdn=input,"bilibili.cdn",tag=默认开启，配置为"#"时关闭, desc=默认开启，配置为"#"时关闭\nupos-sz-mirrorcos.bilivideo.com (腾讯云)\nupos-sz-mirrorcosb.bilivideo.com (腾讯云)\nupos-sz-mirrorcoso1.bilivideo.com (腾讯云)\nupos-sz-mirrorali.bilivideo.com (阿里云)\nupos-sz-mirroralib.bilivideo.com (阿里云)\nupos-sz-mirroralio1.bilivideo.com (阿里云)\nupos-sz-mirrorcosov.bilivideo.com (腾讯云海外)\nupos-sz-mirroraliov.bilivideo.com (阿里云海外)\n\n屏蔽P2P: 默认开启，配置为"#"时关闭\n\n日志等级\n- 1: DEBUG\n- 2: INFO\n- 3: WARN\n- 4: ERROR\n- 5: OFF
 cdnHost=input,"upos-sz-mirrorcos.bilivideo.com",tag=自定义CDN, desc=自定义CDN
 logLevel=input,"4",tag=日志等级, desc=日志等级
 
