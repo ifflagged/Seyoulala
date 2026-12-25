@@ -1,4 +1,4 @@
-#规则数量:28
+#规则数量:31
 #不支持的规则数量:0
 #已排除的规则数量:0
 
@@ -33,3 +33,6 @@ payload:
   - DOMAIN-SUFFIX,misaka.si
   - DOMAIN-SUFFIX,taotu.ink
   - DOMAIN-SUFFIX,imetyou.top
+  - DOMAIN-SUFFIX,5671234.xyz
+  - DOMAIN-SUFFIX,shufu.club
+  - IP-CIDR,192.200.117.202/32,no-resolve
